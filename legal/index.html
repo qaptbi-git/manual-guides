@@ -1,1640 +1,1990 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Penggunaan Website dan Odoo Legal | PT Bintang Internasional</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Inter', sans-serif; }
-    .accordion-content {
-      display: none;
-    }
-    .accordion-item.active .accordion-content {
-      display: block;
-    }
-    .accordion-item.active .accordion-icon {
-      transform: rotate(180deg);
-    }
-    .accordion-icon {
-      transition: transform 0.2s ease;
-    }
-  </style>
-</head>
-<body class="bg-slate-50 text-slate-800 antialiased">
-
-  <!-- Top Navbar -->
-  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <div class="w-9 h-9 rounded-lg bg-indigo-600 text-white font-bold flex items-center justify-center text-sm shadow-sm">
-          PTBI
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Penggunaan Website dan Odoo Legal | PT Bintang Internasional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .accordion-content {
+        display: none;
+      }
+      .accordion-item.active .accordion-content {
+        display: block;
+      }
+      .accordion-item.active .accordion-icon {
+        transform: rotate(180deg);
+      }
+      .accordion-icon {
+        transition: transform 0.2s ease;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased">
+    <!-- Top Navbar -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-9 h-9 rounded-lg bg-indigo-600 text-white font-bold flex items-center justify-center text-sm shadow-sm"
+          >
+            PTBI
+          </div>
+          <div>
+            <span
+              class="font-bold text-slate-900 tracking-tight block leading-none"
+              >PT Bintang Internasional</span
+            >
+            <span class="text-xs text-slate-500"
+              >Manual Guide &bull; HR Legal - Website &amp; Odoo</span
+            >
+          </div>
         </div>
-        <div>
-          <span class="font-bold text-slate-900 tracking-tight block leading-none">PT Bintang Internasional</span>
-          <span class="text-xs text-slate-500">Manual Guide &bull; HR Legal - Website &amp; Odoo</span>
-        </div>
-      </div>
-      <div class="flex items-center gap-2">
-        <button id="expandAllBtn" class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 transition">
-          Buka Semua Menu
-        </button>
-        <button id="collapseAllBtn" class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 transition">
-          Tutup Semua
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main Content -->
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
-
-    <!-- Page Title & Intro -->
-    <section class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-b border-slate-100 pb-5">
-        <div>
-          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 mb-2">
-            HR Legal - Website (Phase 2)
-          </span>
-          <h1 class="text-2xl sm:text-3xl font-bold text-slate-900">Penggunaan Website dan Odoo Legal</h1>
-          <p class="text-sm text-slate-600 mt-1">
-            Panduan lengkap pengajuan (Requester), pengelolaan S&amp;K Website, serta proses Review, Approve, dan Reject di Odoo untuk seluruh modul HR Legal.
-          </p>
-        </div>
-        <div class="flex flex-wrap gap-2 text-xs">
-          <a href="https://mybintang.co.id/legal/" target="_blank" class="px-3 py-2 rounded-lg bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition">
-            Website Legal &nearr;
-          </a>
-          <a href="https://app.mybintang.co.id/web/" target="_blank" class="px-3 py-2 rounded-lg bg-slate-800 text-white font-medium hover:bg-slate-900 transition">
-            Odoo App &nearr;
-          </a>
+        <div class="flex items-center gap-2">
+          <button
+            id="expandAllBtn"
+            class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 transition"
+          >
+            Buka Semua Menu
+          </button>
+          <button
+            id="collapseAllBtn"
+            class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 transition"
+          >
+            Tutup Semua
+          </button>
         </div>
       </div>
+    </header>
 
-      <!-- Version History -->
-      <div class="mt-5">
-        <h2 class="text-sm font-semibold text-slate-800 uppercase tracking-wider mb-3">Version History</h2>
-        <div class="overflow-x-auto rounded-lg border border-slate-200">
-          <table class="min-w-full divide-y divide-slate-200 text-sm">
-            <thead class="bg-slate-50 text-slate-600 font-semibold text-xs uppercase">
-              <tr>
-                <th class="px-4 py-2.5 text-left w-24">Version #</th>
-                <th class="px-4 py-2.5 text-left w-44">Implemented By</th>
-                <th class="px-4 py-2.5 text-left w-40">Revision Date</th>
-                <th class="px-4 py-2.5 text-left">Version Summary</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-200 bg-white text-slate-700">
-              <tr>
-                <td class="px-4 py-2.5 font-medium">1.0</td>
-                <td class="px-4 py-2.5">Fadhil Maulana</td>
-                <td class="px-4 py-2.5">10 Maret 2026</td>
-                <td class="px-4 py-2.5">Initial Draft - Pembuatan Manual Book Website Legal</td>
-              </tr>
-              <tr>
-                <td class="px-4 py-2.5 font-medium">1.1</td>
-                <td class="px-4 py-2.5">Fadhil Maulana</td>
-                <td class="px-4 py-2.5">13 Maret 2026</td>
-                <td class="px-4 py-2.5">Penambahan langkah-langkah requester mengajukan laporan/pengaduan &amp; akses user Legal di Odoo</td>
-              </tr>
-              <tr>
-                <td class="px-4 py-2.5 font-medium">1.2</td>
-                <td class="px-4 py-2.5">Fadhil Maulana</td>
-                <td class="px-4 py-2.5">30 Maret 2026</td>
-                <td class="px-4 py-2.5">Detail alur requester &amp; Legal, notifikasi email approval/rejection, notif Odoo, &amp; dashboard HR/Legal</td>
-              </tr>
-              <tr class="bg-indigo-50/40">
-                <td class="px-4 py-2.5 font-semibold text-indigo-700">2.0</td>
-                <td class="px-4 py-2.5 font-medium">Fadhil Maulana</td>
-                <td class="px-4 py-2.5">November 2026</td>
-                <td class="px-4 py-2.5">Update Phase 2: Penambahan seluruh 19 menu layanan HR Legal (Website &amp; Odoo) lengkap dengan Path &amp; Action serta konfigurasi URL gambar terpusat</td>
-              </tr>
-            </tbody>
-          </table>
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+      <!-- Page Title & Intro -->
+      <section
+        class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm"
+      >
+        <div
+          class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-b border-slate-100 pb-5"
+        >
+          <div>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 mb-2"
+            >
+              HR Legal - Website (Phase 2)
+            </span>
+            <h1 class="text-2xl sm:text-3xl font-bold text-slate-900">
+              Penggunaan Website dan Odoo Legal
+            </h1>
+            <p class="text-sm text-slate-600 mt-1">
+              Panduan lengkap pengajuan (Requester), pengelolaan S&amp;K
+              Website, serta proses Review, Approve, dan Reject di Odoo untuk
+              seluruh modul HR Legal.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <a
+              href="https://mybintang.co.id/legal/"
+              target="_blank"
+              class="px-3 py-2 rounded-lg bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition"
+            >
+              Website Legal &nearr;
+            </a>
+            <a
+              href="https://app.mybintang.co.id/web/"
+              target="_blank"
+              class="px-3 py-2 rounded-lg bg-slate-800 text-white font-medium hover:bg-slate-900 transition"
+            >
+              Odoo App &nearr;
+            </a>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Search & Filter Bar -->
-    <section class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
-      <div class="relative flex-1">
-        <input
-          type="text"
-          id="searchInput"
-          placeholder="Cari menu atau langkah (misal: Perizinan, HKI, Terminasi, Perjanjian Kerja, S&K)..."
-          class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 shadow-sm"
-        />
-        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M16.65 10.5a6.15 6.15 0 11-12.3 0 6.15 6.15 0 0112.3 0z" />
-        </svg>
-      </div>
-      <div class="flex gap-2 overflow-x-auto pb-1 sm:pb-0" id="categoryFilters">
-        <button data-filter="all" class="filter-btn active px-3 py-2 rounded-lg text-xs font-semibold bg-indigo-600 text-white whitespace-nowrap">Semua (23)</button>
-        <button data-filter="umum" class="filter-btn px-3 py-2 rounded-lg text-xs font-medium bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 whitespace-nowrap">Panduan Umum &amp; Admin</button>
-        <button data-filter="layanan" class="filter-btn px-3 py-2 rounded-lg text-xs font-medium bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 whitespace-nowrap">19 Menu Layanan Legal</button>
-      </div>
-    </section>
+        <!-- Version History -->
+        <div class="mt-5">
+          <h2
+            class="text-sm font-semibold text-slate-800 uppercase tracking-wider mb-3"
+          >
+            Version History
+          </h2>
+          <div class="overflow-x-auto rounded-lg border border-slate-200">
+            <table class="min-w-full divide-y divide-slate-200 text-sm">
+              <thead
+                class="bg-slate-50 text-slate-600 font-semibold text-xs uppercase"
+              >
+                <tr>
+                  <th class="px-4 py-2.5 text-left w-24">Version #</th>
+                  <th class="px-4 py-2.5 text-left w-44">Implemented By</th>
+                  <th class="px-4 py-2.5 text-left w-40">Revision Date</th>
+                  <th class="px-4 py-2.5 text-left">Version Summary</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 bg-white text-slate-700">
+                <tr>
+                  <td class="px-4 py-2.5 font-medium">1.0</td>
+                  <td class="px-4 py-2.5">Fadhil Maulana</td>
+                  <td class="px-4 py-2.5">10 Maret 2026</td>
+                  <td class="px-4 py-2.5">
+                    Initial Draft - Pembuatan Manual Book Website Legal
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-2.5 font-medium">1.1</td>
+                  <td class="px-4 py-2.5">Fadhil Maulana</td>
+                  <td class="px-4 py-2.5">13 Maret 2026</td>
+                  <td class="px-4 py-2.5">
+                    Penambahan langkah-langkah requester mengajukan
+                    laporan/pengaduan &amp; akses user Legal di Odoo
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-2.5 font-medium">1.2</td>
+                  <td class="px-4 py-2.5">Fadhil Maulana</td>
+                  <td class="px-4 py-2.5">30 Maret 2026</td>
+                  <td class="px-4 py-2.5">
+                    Detail alur requester &amp; Legal, notifikasi email
+                    approval/rejection, notif Odoo, &amp; dashboard HR/Legal
+                  </td>
+                </tr>
+                <tr class="bg-indigo-50/40">
+                  <td class="px-4 py-2.5 font-semibold text-indigo-700">2.0</td>
+                  <td class="px-4 py-2.5 font-medium">Fadhil Maulana</td>
+                  <td class="px-4 py-2.5">November 2026</td>
+                  <td class="px-4 py-2.5">
+                    Update Phase 2: Penambahan seluruh 19 menu layanan HR Legal
+                    (Website &amp; Odoo) lengkap dengan Path &amp; Action serta
+                    konfigurasi URL gambar terpusat
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
 
-    <!-- Accordion Container -->
-    <section id="accordionContainer" class="space-y-3">
-      <!-- Rendered dynamically by JS -->
-    </section>
+      <!-- Search & Filter Bar -->
+      <section
+        class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between"
+      >
+        <div class="relative flex-1">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Cari menu atau langkah (misal: Perizinan, HKI, Terminasi, Perjanjian Kerja, S&K)..."
+            class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 shadow-sm"
+          />
+          <svg
+            class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M21 21l-4.35-4.35M16.65 10.5a6.15 6.15 0 11-12.3 0 6.15 6.15 0 0112.3 0z"
+            />
+          </svg>
+        </div>
+        <div
+          class="flex gap-2 overflow-x-auto pb-1 sm:pb-0"
+          id="categoryFilters"
+        >
+          <button
+            data-filter="all"
+            class="filter-btn active px-3 py-2 rounded-lg text-xs font-semibold bg-indigo-600 text-white whitespace-nowrap"
+          >
+            Semua (23)
+          </button>
+          <button
+            data-filter="umum"
+            class="filter-btn px-3 py-2 rounded-lg text-xs font-medium bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 whitespace-nowrap"
+          >
+            Panduan Umum &amp; Admin
+          </button>
+          <button
+            data-filter="layanan"
+            class="filter-btn px-3 py-2 rounded-lg text-xs font-medium bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 whitespace-nowrap"
+          >
+            19 Menu Layanan Legal
+          </button>
+        </div>
+      </section>
 
-  </main>
+      <!-- Accordion Container -->
+      <section id="accordionContainer" class="space-y-3">
+        <!-- Rendered dynamically by JS -->
+      </section>
+    </main>
 
-  <footer class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-xs text-slate-400 border-t border-slate-200 mt-12">
-    &copy; 2026 PT Bintang Internasional &bull; ICT Quality Assurance &amp; HR Legal Documentation
-  </footer>
+    <footer
+      class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-xs text-slate-400 border-t border-slate-200 mt-12"
+    >
+      &copy; 2026 PT Bintang Internasional &bull; ICT Quality Assurance &amp; HR
+      Legal Documentation
+    </footer>
 
-  <!-- External Config for Image URLs -->
-  <script src="images-config.js"></script>
+    <!-- External Config for Image URLs -->
+    <script src="images-config.js"></script>
 
-  <!-- Manual Guide Data & Accordion Logic -->
-  <script>
-    const MANUAL_SECTIONS = [
-  {
-    "id": "panduan_public_user",
-    "category": "umum",
-    "badge": "Public User (Website)",
-    "title": "Panduan Pengajuan Layanan oleh Public User (Menu Services)",
-    "subtitle": "Daftar menu layanan yang dapat diakses & diajukan langsung oleh Public User melalui https://dev.mybintang.co.id/legal/",
-    "defaultOpen": false,
-    "steps": [
-      {
-        "stepTitle": "Step 1 – Akses Website Legal & Menu Services",
-        "actions": [
-          "Buka Browser (Chrome / Firefox / Edge).",
-          "Akses URL Website Legal: <code>https://dev.mybintang.co.id/legal/</code>.",
-          "Pada navigasi atas, arahkan kursor atau klik menu <strong>Services</strong> untuk melihat seluruh layanan yang tersedia bagi Public User (Requester)."
-        ]
-      },
-      {
-        "stepTitle": "Step 2 – Daftar Menu Services yang Dapat Diakses Public User",
-        "actions": [
-          "<strong>Indikasi Pelanggaran</strong> &ndash; mencakup pengajuan <em>Indikasi Pelanggaran Karyawan</em> dan <em>Indikasi Pelanggaran Mitra</em>.",
-          "<strong>Manajemen Perubahan Level Status</strong> &rarr; Submenu <strong>Demosi Karyawan</strong> &amp; <strong>Pengangkatan Karyawan Tidak Tetap (PKWTT)</strong>.",
-          "<strong>Penyusunan Perjanjian</strong> &rarr; Submenu <strong>Perjanjian Perusahaan</strong> &amp; <strong>Perjanjian Kerja</strong>.",
-          "<strong>Permintaan Dokumen dan Legalisasi Dokumen</strong> &rarr; Submenu <strong>Dokumen Perusahaan</strong> &amp; <strong>Legalisasi Dokumen</strong>.",
-          "<strong>Legal Review</strong>.",
-          "<strong>Perkara dan pendapat hukum</strong>.",
-          "<strong>Komunikasi Eksternal</strong>.",
-          "<strong>Perizinan</strong>.",
-          "<strong>Konsultasi dan Bantuan Lain</strong>."
-        ]
-      },
-      {
-        "stepTitle": "Step 3 – Baca S&K, Isi Form & Submit Pengajuan",
-        "actions": [
-          "Baca terlebih dahulu detail <strong>Syarat &amp; Ketentuan (S&amp;K)</strong> pada halaman layanan yang dipilih, lalu klik tombol <strong>Form</strong> menuju halaman pengisian.",
-          "Isi seluruh field wajib yang memiliki tanda (<code>*</code>) dengan data yang benar dan valid, unggah lampiran pendukung (jika diminta), dan bubuhkan <strong>Tanda Tangan Pengaju</strong>.",
-          "Klik tombol <strong>Kirim / Submit</strong> hingga muncul pop-up konfirmasi berhasil, lalu klik <strong>OK</strong>.",
-          "Data pengajuan otomatis masuk ke sistem Odoo HR Legal dan Public User akan menerima <strong>notifikasi email</strong> saat pengajuan terkirim serta saat dokumen di-<strong>Approve</strong> atau di-<strong>Reject</strong> oleh tim HR/Legal."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "update_sk",
-    "category": "umum",
-    "badge": "Admin WordPress",
-    "title": "Cara Update Detail S&K pada Website",
-    "subtitle": "Panduan mengubah Syarat & Ketentuan pada halaman layanan di WordPress Legal",
-    "defaultOpen": false,
-    "steps": [
-      {
-        "stepTitle": "Akses Halaman Admin WordPress Legal",
-        "actions": [
-          "Buka Browser (Chrome / Firefox / Edge).",
-          "Akses URL: <code>https://mybintang.co.id/legal/wp-admin/</code>.",
-          "Masukkan <strong>Username</strong> dan <strong>Password</strong> admin, lalu klik <strong>Log In</strong>."
-        ]
-      },
-      {
-        "stepTitle": "Pilih Halaman & Update Detail S&K",
-        "actions": [
-          "Pada menu Sidebar sebelah kiri, klik menu <strong>Pages</strong>.",
-          "Cari dan pilih Page dengan judul layanan terkait yang <strong>tidak mengandung kata \"form\"</strong>.",
-          "Isi atau perbarui detail <strong>Syarat &amp; Ketentuan (S&amp;K)</strong> sesuai kebijakan terbaru.",
-          "Klik tombol <strong>Update / Save</strong> di pojok kanan atas untuk menyimpan perubahan."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "panduan_hr_legal",
-    "category": "umum",
-    "badge": "User HR/Legal (Odoo)",
-    "title": "Panduan Penggunaan User HR/Legal (Create New, Review, Approve & Reject di Odoo)",
-    "subtitle": "Alur pengajuan baru oleh User Role Legal di dev-hr.mybintang.co.id serta pemeriksaan laporan masuk hingga keputusan akhir",
-    "defaultOpen": false,
-    "steps": [
-      {
-        "stepTitle": "Step 1 – Login ke Sistem Odoo",
-        "actions": [
-          "Buka sistem Odoo melalui URL: <code>https://app.mybintang.co.id/web/</code> (atau <code>https://dev-hr.mybintang.co.id/</code> untuk environment HR/Legal).",
-          "Masukkan <strong>Email</strong> dan <strong>Password</strong> akun HR/Legal, lalu klik <strong>Login</strong>."
-        ]
-      },
-      {
-        "stepTitle": "Step 2 – Create New (All Menu) oleh User Role Legal di dev-hr.mybintang.co.id",
-        "actions": [
-          "Akses URL <code>https://dev-hr.mybintang.co.id/</code> dan login menggunakan akun Odoo role <strong>HR/Legal</strong>.",
-          "Buka Modul <strong>HR Legal - Website</strong>, lalu pilih menu layanan terkait (Indikasi Pelanggaran, Manajemen Perubahan Level / Demosi &amp; Pengangkatan, Penyusunan Perjanjian, Permintaan Dokumen &amp; Legalisasi, Perizinan, atau menu Lainnya seperti Legal Review, Perkara &amp; Pendapat Hukum, Komunikasi Eksternal, Konsultasi, HKI, Investigasi Internal, Dokumen Arsip, Monitoring Kepatuhan, Peraturan Perusahaan, dan Terminasi).",
-          "Klik tombol <strong>Baru / New</strong> pada list view menu yang dipilih.",
-          "Lengkapi seluruh tab form pengajuan sesuai jenis menu (Basic Information, Requester Information, detail objek/perkara, dan lampiran), lalu klik <strong>Simpan</strong> hingga nomor dokumen terbentuk otomatis.",
-          "Lanjutkan proses verifikasi dengan klik <strong>Review</strong> &rarr; <strong>Approve</strong> &rarr; <strong>On Progress</strong> &rarr; isi tab Manajemen &rarr; pilih status akhir (<em>Need Revision / Completed / Closed / Cancelled</em>) atau klik <strong>Reject</strong>."
-        ]
-      },
-      {
-        "stepTitle": "Step 3 – Cek Notifikasi Laporan Masuk",
-        "actions": [
-          "Klik ikon <strong>Notifikasi (Jam / Aktivitas)</strong> pada top bar untuk melihat jumlah dan jenis laporan terbaru yang masuk.",
-          "Klik item notifikasi tersebut untuk langsung membuka halaman daftar/detail laporan."
-        ]
-      },
-      {
-        "stepTitle": "Step 4 – Membuka Menu Laporan Website Legal",
-        "actions": [
-          "Klik Modul <strong>Bintang</strong> pada menu utama Odoo.",
-          "Pilih menu <strong>HR Legal - Website</strong> untuk melihat seluruh sub-menu pengajuan (Indikasi Pelanggaran, Demosi Karyawan, Pengangkatan Karyawan Tidak Tetap, Penyusunan Perjanjian, Dokumen Perusahaan, Legalisasi Dokumen, Legal Review, Perkara &amp; Pendapat Hukum, Komunikasi Eksternal, Perizinan, Konsultasi, HKI, Investigasi Internal, Dokumen Arsip, Monitoring Kepatuhan, Peraturan Perusahaan, dan Terminasi)."
-        ]
-      },
-      {
-        "stepTitle": "Step 5 – Membuka Detail & Melakukan Review Laporan",
-        "actions": [
-          "Klik salah satu record laporan pada daftar list sub-menu yang dipilih.",
-          "Klik tombol <strong>Review</strong> sehingga status pengajuan berubah menjadi <strong>Under Review</strong>.",
-          "Periksa kelengkapan data isian serta unduh (download) dokumen attachment yang dilampirkan requester."
-        ]
-      },
-      {
-        "stepTitle": "Step 6 – Keputusan Laporan (Approve / Reject)",
-        "actions": [
-          "<strong>Jika Valid (Approve):</strong> Klik tombol <strong>Approve</strong> &rarr; masukkan catatan/alasan persetujuan &rarr; status berubah menjadi <strong>Approved</strong> &rarr; pada bagian Log Catatan klik <strong>Tandai Selesai</strong>.",
-          "<strong>Jika Tidak Valid / Data Kurang (Reject):</strong> Klik tombol <strong>Reject</strong> &rarr; masukkan alasan penolakan &rarr; status berubah menjadi <strong>Rejected</strong> &rarr; pada bagian Log Catatan klik <strong>Tandai Selesai</strong>.",
-          "Setelah di-Approve atau di-Reject, sistem otomatis mengirimkan <strong>notifikasi email</strong> hasil keputusan ke alamat email Requester."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "dashboard_hr_legal",
-    "category": "umum",
-    "badge": "Monitoring",
-    "title": "Dashboard HR/Legal",
-    "subtitle": "Monitoring rekapitulasi dan status seluruh pengajuan layanan legal secara real-time",
-    "defaultOpen": false,
-    "steps": [
-      {
-        "stepTitle": "Akses Dashboard HR/Legal di Odoo",
-        "actions": [
-          "Login ke Odoo (<code>https://app.mybintang.co.id/web/</code>) dan buka Modul <strong>Bintang</strong>.",
-          "Pilih menu <strong>HR Legal - Website</strong>.",
-          "Klik sub-menu <strong>Dashboard</strong> untuk memantau statistik pengajuan berdasarkan status (Draft, Submitted, Under Review, Approved, Rejected) dan kategori layanan."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "indikasi_pelanggaran_karyawan",
-    "category": "layanan",
-    "badge": "Sheet 1",
-    "title": "1. Indikasi Pelanggaran Karyawan",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Website Legal - Indikasi Pelanggaran Karyawan",
-    "defaultOpen": true,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Indikasi Pelanggaran\n4. Pilih Menu Indikasi Pelanggaran Karyawan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Laporan Indikasi Pelanggaran Karyawan",
-        "pathAction": "1. Klik Button Baru\n2. Isi Form Indikasi Pelanggaran Karyawan\n3. Isi Tab Reporter Information, Reported Employee Information, Violation Information, Witnesses & Evidence, Action Recommendations, Manajemen Dokumen"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Mengisi Tab Reporter Information",
-        "pathAction": "1. Klik Tab Reporter Information\n2. Isi Field Inputan :\n• Email Pelapor \n• Unit Bisnis \n• Nama Lengkap Pelapor \n• Jabatan Pelapor \n• NIK Karyawan (Pelapor) \n• Lokasi Kerja Pelapor \n• Tipe Hubungan Pelapor \n• Tanda Tangan Digital"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Mengisi Tab Reported Employee Information",
-        "pathAction": "1. Klik Tab Reported Employee Information \n2. Isi Field Inputan :\n• Tanggal Pemeriksaan Karyawan\n• Nama Lengkap Karyawan (Terlapor)\n• NIK Karyawan (Terlapor)\n• Jabatan Karyawan (Terlapor)\n• Departemen Karyawan (Terlapor)"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Mengisi Tab Violation Information",
-        "pathAction": "1. Klik Tab Violation Information\n2. Isi Field Inputan :\n• Sumber Informasi Pelanggaran\n• Investigasi Awal Dilakukan?\na. VIOLATION DETAILS (5W 1H)\n• Apa - Pelanggaran yang Dilakukan\n• Kapan - Pelanggaran Terjadi\n• Dimana - Lokasi Pelanggaran\n• Siapa - Orang yang Melakukan\n• Kenapa - Alasan Pelanggaran\n• Bagaimana - Kronologi Detail\nb. ADDITIONAL INFORMATION\n• Informasi/Catatan Tambahan\n• Bukti yang Dimiliki"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Mengisi Tab Witnesses & Evidence",
-        "pathAction": "1. Klik Tab Witnesses & Evidence\n2. Isi Field Inputan :\na. WITNESS 1\n• Nama Lengkap Saksi 1\n• Keterangan Saksi 1\nb. WITNESS 2\n• Nama Lengkap Saksi 2\n• Keterangan Saksi 2\nc. File Evidence\n• Upload File Evidence"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Mengisi Tab Action Recommendations",
-        "pathAction": "1. Klik Tab Aciton Recommendations\n2. Isi Field Inputan :\n• Rekomendasi Tindakan Sementara"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Simpan Form",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Indikasi Pelanggaran Pekerja - 01/___/IDP/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Maka Ketika Approve Public User mendapatkan Notif berupa email\n3. Klik Button On Progress\n4. Isi Tab Manajemen\nA. PERUBAHAN JABATAN\n- Jabatan Lama\n- Jabatan Baru\n- Jenis Perubahan\n- Jumlah Perpanjangan PKWT\nB. RIWAYAT DAN KEPATUHAN\n- Surat Peringatan Aktif\n- Kasus indisipliner dalam proses investigasi\n- Tingkat Kehadiran (kecuali absen yang diatur dalam perusahaan)\n- Riwayat Pelanggaran (dalam satu tahun terakhir)\nC. EVALUASI KINERJA\n- Nilai Skor Evaluasi Kinerja Periode Terakhir\n- Konsistensi Kinerja 2 Tahun Terakhir (berdasarkan skor)\n- Nilai hasil assessment\n- Nilai hasil presentasi\n- Total Nilai\n- Ketersediaan formasi/headcount\n- Keterangan\n- Catatan\n5. Setelah Mengisi Tab Management, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID010 dan TC-ID011 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "indikasi_pelanggaran_mitra",
-    "category": "layanan",
-    "badge": "Sheet 2",
-    "title": "2. Indikasi Pelanggaran Mitra",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Website Legal - Indikasi Pelanggaran Mitra",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Indikasi Pelanggaran\n4. Pilih Menu Indikasi Pelanggaran Mitra Usaha"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Laporan Indikasi Pelanggaran Mitra Usaha",
-        "pathAction": "1. Klik Button Baru\n2. Isi Form Indikasi Pelanggaran Mitra Usaha\n3. Isi Tab Reporter Information, Vendor Information, Violation Information, Witnesses & Evidence, Action Recommendations, Manajemen Dokumen"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Mengisi Tab Reporter Information",
-        "pathAction": "1. Klik Tab Reporter Information\n2. Isi Field Inputan :\n• Email Pelapor \n• Unit Bisnis \n• Nama Lengkap Pelapor \n• Jabatan Pelapor \n• NIK Karyawan (Pelapor) \n• Lokasi Kerja Pelapor\n• Tanda Tangan Digital"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Mengisi Tab Vendor Information",
-        "pathAction": "1. Klik Tab Reported Employee Information \n2. Isi Field Inputan :\n• Nama Mitra Usaha   \n• Alamat Mitra Usaha   \n• Jenis Kerjasama   \n• Nomor Perjanjian   \n• Judul Perjanjian"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Mengisi Tab Violation Information",
-        "pathAction": "1. Klik Tab Violation Information\n2. Isi Field Inputan :\n• Sumber Informasi Pelanggaran\n• Investigasi Awal Dilakukan?\na. VIOLATION DETAILS (5W 1H)\n• Apa - Pelanggaran yang Dilakukan\n• Kapan - Pelanggaran Terjadi\n• Dimana - Lokasi Pelanggaran\n• Siapa - Orang yang Melakukan\n• Kenapa - Alasan Pelanggaran\n• Bagaimana - Kronologi Detail\nb. ADDITIONAL INFORMATION\n• Informasi/Catatan Tambahan\n• Bukti yang Dimiliki"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Mengisi Tab Witnesses & Evidence",
-        "pathAction": "1. Klik Tab Witnesses & Evidence\n2. Isi Field Inputan :\na. WITNESS 1\n• Nama Lengkap Saksi 1\n• Keterangan Saksi 1\nb. WITNESS 2\n• Nama Lengkap Saksi 2\n• Keterangan Saksi 2\nc. File Evidence\n• Upload File Evidence"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Mengisi Tab Action Recommendations",
-        "pathAction": "1. Klik Tab Aciton Recommendations\n2. Isi Field Inputan :\n• Rekomendasi Tindakan Sementara"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Simpan Form",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Indikasi Pelanggaran Mitra Usaha - 01/___/IDM/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen\n4. Pilih Opsi Tindak Lanjut\na. Investigasi\nb. Pemutusan Hubungan Kerja\n5. Setelah Mengisi Tab Management, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID010 dan TC-ID011 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "demosi_karyawan",
-    "category": "layanan",
-    "badge": "Sheet 3",
-    "title": "3. Demosi Karyawan",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Website Legal - Demosi Karyawan",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Manajemen Perubahaan Level\n4. Klik Submenu Manajemen Demosi Karyawan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Laporan Demosi Karyawan",
-        "pathAction": "1. Klik Button New\n2. Isi Form Employee Demotion Form\n3. Isi Tab Basic Information, Requester Information, Employee Demotion Information, Demotion Reason, Form Submission, Demotion Management"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Mengisi Tab Basic Information",
-        "pathAction": "1. Klik Tab Basic Information\n2. Isi Filed Inputan : \n- Email Pemohon\n- Unit Bisnis"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Mengisi Tab Requester Information",
-        "pathAction": "1. Klik Tab Requester Information\n2. Isi Form Field Inputan :\n- Nama Lengkap Pemohon\n- NIK Karyawan\n- Jabatan Pemohon\n- Departement Pemohon\n- Tanda Tangan Digital"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Mengisi Tab Employee Demotion Information",
-        "pathAction": "1. Klik Tab Employee Demotion Information\n2. Isi Form Field Inputan : \n- Nama Lengkap Karyawan\n- NIK Karyawan\n- Posisi Saat Ini Karyawan\n- Tanggal Mulai Kerja\n- Tanggal Berakhir Kerja\n- Status Kerja Karyawan"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Mengisi Tab Demotion Reason",
-        "pathAction": "1. Klik Tab Demotion Reason\n2. Isi Alasan Demosi\n3. Isi Notes"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Mengisi Tab Submission",
-        "pathAction": "1. Klik Tab Submission\n2. Upload Pengajuan Form Demosi"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Simpan Form",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Demosi - 01/___/DMS/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Demotion Manajement \n- Jabatan Lama \n- Jabatan Baru \n- Jenis Perubahan \n- Tanggal Efektif \n- Dasar Perubahan \n- Nomor SK/Surat Divisi \n- Keterangan\n4. Setelah Mengisi Tab Management, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "-",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID010 dan TC-ID011 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "pengangkatan_karyawan_tidak_tetap",
-    "category": "layanan",
-    "badge": "Sheet 4",
-    "title": "4. Pengangkatan Karyawan Tidak Tetap",
-    "subtitle": "Modul: HR Legal • Fitur: Website Legal - Pengangkatan Karyawan Tidak Tetap",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Manajemen Perubahaan Level\n4. Klik Submenu Manajemen Demosi Karyawan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Laporan Pengangkatan Karyawan Tidak Tetap",
-        "pathAction": "1. Klik Button New\n2. Isi Form Pengangkatan Karyawan Tidak Tetap\n3. Isi Tab Basic Information, Requester Information, Employee Demotion Information, Demotion Reason, Form Submission, Demotion Management"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Mengisi Tab Requester Information",
-        "pathAction": "1. Klik Tab Requester Information\n2. Isi Form Field Inputan :\n- Email Pemohon\n- Unit Bisnis\n- Nama Lengkap Pemohon\n- Jabatan Pemohon\n- NIK Pemohon\n- Departemen Pemohon\n- Tanda Tangan Digital"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Mengisi Tab Employee Information",
-        "pathAction": "1. Klik Tab Employee Information\n2. Isi Form Field Inputan : \n- Nama Lengkap Karyawan\n- NIK Karyawan\n- Jabatan Karyawan\n- Departemen Karyawan\n- Tanggal Mulai Kerja\n- Tanggal Berakhir Kontrak\n- Lama Masa Kerja\n- Upload File Rekap Evaluasi Kontrak"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Simpan Form",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya PKWTT - 01/___/PKWTT/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Perubahaan\n- Jabatan Lama \n- Jabatan Baru \n- Jenis Perubahan \n- Tanggal Efektif \n- Dasar Perubahan \n- Nomor SK/Surat Divisi \n- Keterangan\n4. Setelah Mengisi Tab Management, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID010 dan TC-ID011 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "penyusunan_perjanjian_perusahaan",
-    "category": "layanan",
-    "badge": "Sheet 5",
-    "title": "5. Penyusunan Perjanjian - Perjanjian Perusahaan",
-    "subtitle": "Modul: HR Legal • Fitur: Penyusunan Perjanjian Perusahaan",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Public User Akses Website Legal",
-        "pathAction": "1. Public User Akses URL : https://dev.mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Penyusunan Perjanjian\n4. Pilih Submenu Form Perjanjian Perusahaan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Public User Mengisi Form Perjanjian Perusahaan",
-        "pathAction": "1. Public User Mengisi Form Perjanjian Perusahaan\n2. Mengisi Informasi Umum\n3. Data User Pengaju\n4. Informasi Umum\n5. Pernyataan\n6. Tanda Tangan Pengaju"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Public User Submit Pengajuan",
-        "pathAction": "1. Klik Button Kirim Permintaan Penyusunan Perjanjian\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "User Legal Akses Website Odoo Mybintang",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Penyusunan Perjanjian\n4. Klik Submenu Perjanjian Perusahaan"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Proses Tindak Lanjut Dokumen yang sudah disubmit",
-        "pathAction": "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Perjanjian\n- Nama Vendor\n- Alamat\n- Jenis Layanan/Jasa/Barang\n- Mulai Perjanjian\n- Akhir Perjanjian\n- Reminder\n- Status Kerjasama\n- Tanggal Bulan Tahun Dibuat\n- Keterangan\n- Korespondensi (Kontak/Email/Fax)\n- Catatan\n- Arsip Dokumen Legalitas Vendor\n- Mata Uang\n- Nilai Kontrak\n- Metode Pembayaran\n- Invoice\n- Addendum\n- PIC Internal\n- PIC Eksternal\n- Link Arsip Perjanjian\n4. Setelah Mengisi Tab Managemen Perjanjian, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Create New Perjanjian Perusahaan via Odoo",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Penyusunan Perjanjian\n4. Klik Submenu Perjanjian Perusahaan"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Mengisi Form Odoo Menu Perjanjian Perusahaan",
-        "pathAction": "1. Klik Button New\n2. Isi Form Perjanjian Perusahaan\n3. Isi Tab Basic Information, Requester Information, Contract Details, Attachments"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Mengisi Tab Basic Information",
-        "pathAction": "1. Klik Tab Basic Information\n2. Isi Form Field Inputan :\n- Email Pemohon\n- Unit Bisnis"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Mengisi Requester Information",
-        "pathAction": "1. Klik Tab Requester Information\n2. Isi Form Field Inputan :\n- Nama Lengkap Pemohon\n- NIK Pemohon\n- Jabatan Pemohon\n- Departemen Pemohon\n- Tanda Tangan Digital"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Mengisi Tab Contract Details",
-        "pathAction": "1. Klik Tab Contract Details\n2. Isi Form Field Inputan :\n- Draf Kontrak Tersedia\n- Jenis Penyusunan Kontrak\n- Perlu NDA\n- Tanggal Penandatanganan Perjanjian\n- Jenis Mitra Usaha"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Mengisi Tab Attachments",
-        "pathAction": "1. Klik Tab Attachments\n2. Isi Form Field Inputan\n- Lampiran"
-      },
-      {
-        "tcId": "TC-ID014",
-        "stepDescription": "Simpan Form",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Penyusunan Perjanjian Perusahan - 01/___/LD/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Perjanjian\n- Nama Vendor\n- Alamat\n- Jenis Layanan/Jasa/Barang\n- Mulai Perjanjian\n- Akhir Perjanjian\n- Reminder\n- Status Kerjasama\n- Tanggal Bulan Tahun Dibuat\n- Keterangan\n- Korespondensi (Kontak/Email/Fax)\n- Catatan\n- Arsip Dokumen Legalitas Vendor\n- Mata Uang\n- Nilai Kontrak\n- Metode Pembayaran\n- Invoice\n- Addendum\n- PIC Internal\n- PIC Eksternal\n- Link Arsip Perjanjian\n4. Setelah Mengisi Tab Managemen Perjanjian, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID017",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID018",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID011 dan TC-ID012 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID019",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID008 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "penyusunan_perjanjian_kerja",
-    "category": "layanan",
-    "badge": "Sheet 6",
-    "title": "6. Penyusunan Perjanjian - Perjanjian Kerja",
-    "subtitle": "Modul: HR Legal • Fitur: Penyusunan Perjanjian Kerja",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Public User Akses Website Legal",
-        "pathAction": "1. Public User Akses URL : https://dev.mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Penyusunan Perjanjian\n4. Pilih Submenu Form Perjanjian Kerja"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Public User Mengisi Form Perjanjian Kerja",
-        "pathAction": "1. Data Pengaju\n2. Informasi Karyawan yang Akan Dibuatkan Kontrak\n3. Tanda Tangan Pengaju"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Public User Submit Pengajuan",
-        "pathAction": "1. Klik Button Kirim Pengajuan Penyusunan Perjanjian Kerja\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "User Legal Akses Website Odoo Mybintang",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Penyusunan Perjanjian\n4. Klik Submenu Perjanjian Kerja"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Proses Tindak Lanjut Dokumen yang sudah disubmit",
-        "pathAction": "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Melengkapi Detail Laporan Perjanjian Kerja",
-        "pathAction": "1. Pastikan Data pada Tab Personal Data, Contract Information, Emergency Contact, Work Assignment, Document Upload dan Recruitment Details. Telah Diisi"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Personal Data\n4. Isi Tab Contract Information\n5. Isi Tab Emergency Contract\n6. Work Assignment\n7. Document Upload\n8. Recruitment Details\n9. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Create New Perjanjian Kerja via Odoo",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Penyusunan Perjanjian\n4. Klik Submenu Perjanjian Kerja"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Mengisi Form Odoo Menu Perjanjian Kerja",
-        "pathAction": "1. Klik Button New\n2. Isi Form Perjanjian Kerja\n3. Isi Tab Basic Information, Requester Information, Contract Details, Attachments"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Mengisi Laporan Perjanjian Kerja",
-        "pathAction": "1. Pastikan Data pada Tab berikut telah terisi : \n- Tab Requester Information\n- Tab Personal Data\n- Tab Contract Information\n- Tab Emergency Contact \n- Tab Work Assignment\n- Tab Document Upload  \n- Tab Recruitment Details"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Simpan Document",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Penyusunan Perjanjian Kerja- 01/___/LDK/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID014",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Mengisi Tab Managemen Perjanjian, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID07 dan TC-ID08 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID017",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "pengajuan_dokumen_perusahaan",
-    "category": "layanan",
-    "badge": "Sheet 7",
-    "title": "7. Pengajuan Dokumen Perusahaan",
-    "subtitle": "Modul: HR Legal • Fitur: Pengajuan Dokumen Perusahaan",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Public User Akses Website Legal",
-        "pathAction": "1. Public User Akses URL : https://dev.mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Permintaan Dokumen dan Legalisasi Dokumen\n4. Pilih Submenu Dokumen Perusahaan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Public User Mengisi Form Pengajuan Dokumen Perusahaan",
-        "pathAction": "1. Informasi Pengajuan\n2. Data Pemohon\n3. Permintaan Dokumen Perusahaan\n4. Tanda Tangan Pengaju"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Public User Submit Pengajuan Dokumen Perusahaan",
-        "pathAction": "1. Klik Button Kirim Permintaan Dokumen\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "User Legal Akses Website Odoo Mybintang",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Permintaan Dokumen Dan Legalisasi Dokumen\n4. Klik Submenu Dokumen Perusahaan"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Proses Tindak Lanjut Dokumen yang sudah disubmit",
-        "pathAction": "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Melengkapi Detail Laporan Perjanjian Perusahaan",
-        "pathAction": "1. Pastikan Data pada Tab Requester Information, Document Request pastikan sudah valid"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document dan isi inputan :\n- Cabang/Toko\n- Kategori\n- Jenis Dokumen\n- Keperluan\n- Status\n- Keterangan\n4. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Create New Dokumen Perusahaan via Odoo",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Permintaan Dokumen dan Legalisasi Dokumen\n4. Klik Submenu Dokumen Perusahaan"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Mengisi Form Odoo Menu Dokumen Perusahaan",
-        "pathAction": "1. Klik Button New \n2. Isi Form Dokumen Perusahaan\n3. Isi Tab Requester Information, Document Requester"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Simpan Document",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Permintaan Dokumen  - 01/___/DOC/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document dan isi inputan :\n- Cabang/Toko\n- Kategori\n- Jenis Dokumen\n- Keperluan\n- Status\n- Keterangan\n4. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID014",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID14 dan TC-ID013 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID004 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "pengajuan_legalisasi_dokumen",
-    "category": "layanan",
-    "badge": "Sheet 8",
-    "title": "8. Pengajuan Legalisasi Dokumen",
-    "subtitle": "Modul: HR Legal • Fitur: Pengajuan Legalisasi Dokumen ( Web & Odoo )",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Public User Akses Website Legal",
-        "pathAction": "1. Public User Akses URL : https://dev.mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Permintaan Dokumen dan Legalisasi Dokumen\n4. Pilih Submenu Pengajuan Legalisasi Dokumen"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Public User Mengisi Form Pengajuan Legalisasi Dokumen",
-        "pathAction": "1. Informasi Pengajuan\n2. Data Pemohon\n3. Informasi Legalisasi\n4. Tanda Tangan Pengaju"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Public User Submit Pengajuan Legalisasi Dokumen",
-        "pathAction": "1. Klik Button Kirim Permohonan Legalisasi\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "User Legal Akses Website Odoo Mybintang",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Permintaan Dokumen Dan Legalisasi Dokumen\n4. Klik Submenu Legalisasi Dokumen"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Proses Tindak Lanjut Dokumen yang sudah disubmit",
-        "pathAction": "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Melengkapi Detail Laporan Perjanjian Kerja",
-        "pathAction": "1. Pastikan Data pada Tab Requester Information, Legalization Information pastikan sudah valid"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document dan isi inputan :\n- Cabang\n- Jenis Dokumen\n- Nomor Dokumen\n- Keperluan\n- Status\n- Keterangan\n4. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Create New Legalisasi Dokumen via Odoo",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Permintaan Dokumen dan Legalisasi Dokumen\n4. Klik Submenu Legalisasi Dokumen"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Mengisi Form Odoo Menu Legalisasi Dokumen",
-        "pathAction": "1. Klik Button New \n2. Isi Form Legalisasi Dokumen\n3. Isi Tab Requester Information, Legalization Information"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Simpan Document",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Legalisasi Dokumen - 01/___/LGD/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document dan isi inputan :\n- Cabang\n- Jenis Dokumen\n- Nomor Dokumen\n- Keperluan\n- Status\n- Keterangan\n4. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID014",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID13 dan TC-ID014 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID004 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "legal_review",
-    "category": "layanan",
-    "badge": "Sheet 9",
-    "title": "9. Legal Review",
-    "subtitle": "Modul: HR Legal • Fitur: Pengajuan Legal Review ( Web & Odoo )",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Legal Review"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Baru Dokumen Legal Review via Odoo",
-        "pathAction": "1. Klik Button New\n2. Isi Legal Review\n3. Isi Tab Basic Information, Requester Information, Review Details, PIC and Attachments"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Mengisi Tab Basic Information",
-        "pathAction": "1. Klik Tab Basic Information\n2. Isi Form Field Inputan :\n- Email Pemohon\n- Unit Bisnis"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Mengisi Tab Requester Information",
-        "pathAction": "1. Klik Tab Employee Information\n2. Isi Form Field Inputan : \n- Nama Lengkap Pemohon\n- Jabatan Pemohon\n- NIK Pemohon\n- Departement Pemohon\n- Tanda Tangan Digital"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Mengisi Tab Review Details",
-        "pathAction": "1. Klik Tab Review Details\n2. Isi Form Field Inputan :\n- Jenis Dokumen\n- Nama Perusahaan Mitra\n- Nomor Perjanjian\n- Jenis Kerja Sama\n- Iterasi Review\n- Perlu Meeting\n- Informasi Tambahan"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Mengisi Tab PIC and Attachments",
-        "pathAction": "1. Klik Tab PIC and Attachments \n2. Isi Form Field Inputan :\n- Nama PIC Internal\n- Jabatan PIC Internal\n- Email PIC Internal\n- No. HP PIC Internal\n- PIC Korespondensi\n- Nama PIC Eksternal\n- Jabatan PIC Eksternal\n- Email PIC Eksternal\n- No. HP PIC Eksternal\nATTACHMENTS\n- File Form Pengajuan\n- Lampiran Draf Review"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Simpan Form",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Permintaan Review Dokumen Hukum - 01/___/LR/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Review Result\n- Hasil Review\n- Catatan Review\n- Keterangan\n4. Setelah Mengisi Tab Review Result, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID09 dan TC-ID010 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "perkara_dan_pendapat_hukum",
-    "category": "layanan",
-    "badge": "Sheet 10",
-    "title": "10. Perkara dan Pendapat Hukum",
-    "subtitle": "Modul: HR Legal • Fitur: Perkara dan Pendapat Hukum ( Web & Odoo )",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Public User Akses Website Legal",
-        "pathAction": "1. Public User Akses URL : https://dev.mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Perkara dan Pendapat Hukum"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Public User Mengisi Form Permintaan Perkara dan Pendapat Hukum",
-        "pathAction": "1. Informasi Umum\n2. Data Requester\n3. Informasi Masalah atau Isu yang Dihadapi\n4. Tanda Tangan Pengaju"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Public User Submit Permintaan Perkara dan Pendapat Hukum",
-        "pathAction": "1. Klik Button Kirim Permohonan\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "User Legal Akses Website Odoo Mybintang",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Pengajuan Perkara dan Pendapat Hukum"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Proses Tindak Lanjut Dokumen yang sudah disubmit",
-        "pathAction": "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Melengkapi Detail Laporan Permintaan Perkara dan Pendapat Hukum",
-        "pathAction": "1. Pastikan Data pada Tab Basic Information, Requester Information, Legal Issue Details, Questions and Attachments sudah terisi"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Tindakan dan Inputan Field berikut :\n- Nama Pihak/Karyawan/Vendor\n- PIC\n- Departemen\n- Tanggal Tindakan\n- Risiko\n- Mata Uang\n- Estimasi Biaya\n- Target Penyelesaian\n- Update Terakhir\nDETAIL TINDAKAN\n- Uraian Singkat Masalah\n- Keputusan Direksi\n- Tindakan 1\n- Rekomendasi\n- Keterangan\n4. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Create New Komunikasi Eksternal via Odoo",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Perkara dan Pendapat Hukum"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Mengisi Form Odoo Menu Perkara dan Pendapat Hukum",
-        "pathAction": "1. Klik Button New \n2. Isi Form Perkara dan Pendapat Hukum\n3. Isi Tab Basic Information, Requester Information, Legal Issue Details, Questions and Attachments"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Simpan Document",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Permintaan Pendapat Hukum (Memo Hukum) - 01/___/LO/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Tindakan dan Inputan Field berikut :\n- Nama Pihak/Karyawan/Vendor\n- PIC\n- Departemen\n- Tanggal Tindakan\n- Risiko\n- Mata Uang\n- Estimasi Biaya\n- Target Penyelesaian\n- Update Terakhir\nDETAIL TINDAKAN\n- Uraian Singkat Masalah\n- Keputusan Direksi\n- Tindakan 1\n- Rekomendasi\n- Keterangan\n4. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID014",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID013 dan TC-ID014 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID004 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "komunikasi_eksternal",
-    "category": "layanan",
-    "badge": "Sheet 11",
-    "title": "11. Komunikasi Eksternal",
-    "subtitle": "Modul: HR Legal • Fitur: Komunikasi Eksternal ( Web & Odoo )",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Public User Akses Website Legal",
-        "pathAction": "1. Public User Akses URL : https://dev.mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Permintaan Komunikasi Eksternal"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Public User Mengisi Form Komunikasi Eksternal",
-        "pathAction": "1. Informasi Pengajuan\n2. Data Pengaju\n3. Informasi Komunikasi Eksternal\n4. Tanda Tangan Pengaju"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Public User Submit Komunikasi Eksternal",
-        "pathAction": "1. Klik Button Kirim Komunikasi Eksternal\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "User Legal Akses Website Odoo Mybintang",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Komunikasi Eksternal"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Proses Tindak Lanjut Dokumen yang sudah disubmit",
-        "pathAction": "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Melengkapi Detail Komunikasi Eksternal",
-        "pathAction": "1. Pastikan Data pada Tab Basic Information, Requester Information, Eksternal Communication Information dan Incident Detail sudah terisi"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Create New Komunikasi Eksternal via Odoo",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Komunikasi Eksternal"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Mengisi Form Odoo Menu Komunikasi Eksternal",
-        "pathAction": "1. Klik Button New \n2. Isi Form Komunikasi Eksternal\n3. Isi Tab Basic Information, Requester Information, Eksternal Communication Information dan Incident Detail"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Simpan Document",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Permintaan Komunikasi Eksternal - 01/___/CE/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID014",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID013 dan TC-ID014 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID004 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "perizinan",
-    "category": "layanan",
-    "badge": "Sheet 12",
-    "title": "12. Perizinan",
-    "subtitle": "Modul: HR Legal • Fitur: Perizinan ( Web & Odoo )",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Public User Akses Website Legal",
-        "pathAction": "1. Public User Akses URL : https://dev.mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Perizinan\n4. Klik Button Form Permohonan Pengurusan Perizinan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Public User Mengisi Form Perizinan",
-        "pathAction": "1. Informasi Umum\n2. Data Requester\n3. Informasi Izin\n4. Tanda Tangan Pengaju"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Public User Submit Permintaan Pengurusan Perizinan",
-        "pathAction": "1. Klik Button Permintaan Pengurusan Perizinan\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "User Legal Menambahkan Katergori Perizinan",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Perizinan\n4. Pilih Submenu Kategori\n5. Klik Baru \n6. Isi Kategori yang Ingin Ditambahkan"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "User Legal Akses Website Odoo Mybintang",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Perizinan\n4. Klik Submenu Manajemen Pengajuan Perizinan"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Proses Tindak Lanjut Dokumen yang sudah disubmit",
-        "pathAction": "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Melengkapi Detail Komunikasi Eksternal",
-        "pathAction": "1. Pastikan Data pada Tab Basic Information, Requester Information,License Information, Additional Information, Attachments valid dan terisi"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document, Lalu isi Field Inputan berikut :\nLICENSE\n- Kategori Perizinan\n- Nomor Izin\n- Badan Penerbit\n- Dasar Hukum\n- Area\nVALIDITY\n- Masa Berlaku (Tahun/Bulan)\n- Tanggal Terbit\n- Tanggal Berlaku Sampai\n- Status Berlaku\n- Sisa Hari\n- Reminder\n- Status Proses\nHANDLING\n- PIC Internal\n- Vendor / Konsultan\n- Dokumen Tersimpan (Link)\n4. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Create New Pengajuan Perizinan via Odoo",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Pengajuan Perizinan"
-      },
-      {
-        "tcId": "TC-ID011",
-        "stepDescription": "Mengisi Form Odoo Menu Pengajuan Perizinan",
-        "pathAction": "1. Klik Button New \n2. Isi Form Pengajuan Perizinan\n3. Isi Tab Basic Information, Requester Information,License Information, Additional Information, Attachments"
-      },
-      {
-        "tcId": "TC-ID012",
-        "stepDescription": "Simpan Document",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Perizinan - 01/___/PRM/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID013",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID014",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document, Lalu isi Field Inputan berikut :\nLICENSE\n- Kategori Perizinan\n- Nomor Izin\n- Badan Penerbit\n- Dasar Hukum\n- Area\nVALIDITY\n- Masa Berlaku (Tahun/Bulan)\n- Tanggal Terbit\n- Tanggal Berlaku Sampai\n- Status Berlaku\n- Sisa Hari\n- Reminder\n- Status Proses\nHANDLING\n- PIC Internal\n- Vendor / Konsultan\n- Dokumen Tersimpan (Link)\n4. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID014 dan TC-ID015 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID017",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID005 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "konsultasi_dan_bantuan_lain",
-    "category": "layanan",
-    "badge": "Sheet 13",
-    "title": "13. Konsultasi dan Bantuan Lain",
-    "subtitle": "Modul: HR Legal • Fitur: Konsultasi dan Bantuan Lainnya ( Web & Odoo )",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Komunikasi Konsultasi"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Baru Komunikasi Konsultasi via Odoo",
-        "pathAction": "1. Klik Button New\n2. Isi Form Consultation Request\n3. Isi Tab Basic Information, Requester Information, Request Details"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Mengisi Tab Basic Information",
-        "pathAction": "1. Klik Tab Basic Information\n2. Isi Form Field Inputan :\n- Email Pemohon\n- Unit Bisnis"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Mengisi Tab Requester Information",
-        "pathAction": "1. Klik Tab Employee Information\n2. Isi Form Field Inputan : \n- Nama Lengkap Pemohon\n- Jabatan Pemohon\n- NIK Pemohon\n- Departement Pemohon\n- Tanda Tangan Digital"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Mengisi Tab Request Details",
-        "pathAction": "1. Klik Tab Review Details\n2. Isi Form Field Inputan :\n- Jenis Permintaan\n- Deksripsi Konsultasi\n- Perlu Meeting?\n- Tanggal Meeting"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Simpan Form",
-        "pathAction": "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Konsultasi - 01/___/CSL/HRBP/*Month*/*Year*"
-      },
-      {
-        "tcId": "TC-ID008",
-        "stepDescription": "Update Status ke Under Review",
-        "pathAction": "1. Klik Button Review"
-      },
-      {
-        "tcId": "TC-ID009",
-        "stepDescription": "Dokumen Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document\nHANDLING INFORMATION\n- Topik Konsultasi/Bantuan\n- PIC Internal\n- Status\nTIMELINE\n- Deadline\n- Tanggal Selesai\nDETAILS\n- Ringkasan Permasalahan\n- Tindak Lanjut\n- Output\n- Risiko\n- Catatan\n4. Setelah Mengisi Tab Review Result, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID010",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID015",
-        "stepDescription": "Notify Ke User Public",
-        "pathAction": "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID09 dan TC-ID010 ) user public menerima notif email"
-      },
-      {
-        "tcId": "TC-ID016",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "hki",
-    "category": "layanan",
-    "badge": "Sheet 14",
-    "title": "14. HKI - Hak Kekayaan Intelektual",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Hak Kekayaan Intelektual",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Hak Kekayaan Intelektual"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Baru Data dan Detail HKI",
-        "pathAction": "1. Klik Button New\n2. Isi Form Hak Kekayaan Intelektual\n3. Isi Name HKI\n4. Isi Jenis\n5. Klik Tambahkan Satu Baris untuk menambahkan detail\n6. Muncul Wizard Form Inputan\n- Nomor Registrasi\n- Obyek HKI\n- Pemilik\n- Institusi Penerbit\n- Kelas Barang/Jasa\n- Keterangan\n- Tanggal Terbit\n- Tanggal Efektif\n- Tanggal Berakhir\n- Sisa Hari\n- Dokumen\n7. Klik Simpan"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Klik Simpan",
-        "pathAction": "1. Data Berhasil Tersimpan"
-      }
-    ]
-  },
-  {
-    "id": "investigasi_internal",
-    "category": "layanan",
-    "badge": "Sheet 15",
-    "title": "15. Investigasi Internal",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Investigasi Internal",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Investigasi Internal"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Baru Investigasi Internal",
-        "pathAction": "1. Klik Button New\n2. Isi Form Investigasi Internal\n3. Isi Tab Informasi Kasus\n4. Isi Tab Pelapor dan Terlapor\n5. Isi Tab Investigasi\n6. Isi Tab Catatan"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Klik Simpan",
-        "pathAction": "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan Investigasi Internal - 01/000001/FIP/HRBP/10/2026"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Review Dokumen Investigasi Internal",
-        "pathAction": "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Dokumen Investigasi Internal Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Dokumen Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Report Bulanan",
-        "pathAction": "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari"
-      }
-    ]
-  },
-  {
-    "id": "dokumen_arsip",
-    "category": "layanan",
-    "badge": "Sheet 16",
-    "title": "16. Dokumen Arsip",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Dokumen Arsip",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Dokumen Arsip"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Baru Investigasi Internal",
-        "pathAction": "1. Klik Button New\n2. Isi Form Dokumen Arsip\n3. Isi Tab Bagian Informasi Dokumen\n4. isi Tab Masa Berlaku\n5. Penyimpanan"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Klik Simpan",
-        "pathAction": "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Review Dokumen Arsip",
-        "pathAction": "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Dokumen Arsip Approve",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Dokumen Arsip Rejected",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Notifikasi Ketika Dokumen Akan Expired",
-        "pathAction": "Akan Kirim notification di Odoo setelah statusnya Aman (selain dicabut atau direvisi/diganti) : \nWarning : 90 hari\nUrgent : 30 Hari\nSangat urgent <=15 hari (setiap hari)"
-      }
-    ]
-  },
-  {
-    "id": "monitoring_kepatuhan",
-    "category": "layanan",
-    "badge": "Sheet 17",
-    "title": "17. Monitoring Kepatuhan",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Dokumen Arsip",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Monitoring Kepatuhan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat Baru Monitoring Kepatuhan",
-        "pathAction": "1. Klik Button New\n2. Isi Detail Form Monitoring Kepatuhan\n3. Isi Tab Basic Information\n4. isi Tab Compliance Issue\n5. Isi Tab Risk\n6. Isi Tab Migitation"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Klik Simpan",
-        "pathAction": "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Review Dokumen Arsip",
-        "pathAction": "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Approve Dokumen Monitoring Kepatuhan",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Rejected Dokumen Monitoring Kepatuhan",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      },
-      {
-        "tcId": "TC-ID007",
-        "stepDescription": "Menu Dashboard Persentase",
-        "pathAction": "1. Pilih Menu Lainnya\n2. Klik Submenu Persentase Kepatuhan"
-      }
-    ]
-  },
-  {
-    "id": "peraturan_perusahaan",
-    "category": "layanan",
-    "badge": "Sheet 18",
-    "title": "18. Perarturan Perusahaan",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Dokumen Arsip",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Peraturan Perusahaan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat / Menambahakan Peraturan Perusahaan",
-        "pathAction": "1. Klik Button New\n2. Isi Detail Form Monitoring Peraturan Perusahaan\n3. Isi Field Organisasi\n4. isi Tanggal Kadaluarsa\n5. Isi Status Peraturan\n6. Tambah Policy Line Klik Tambahakan satu baris\n7. Isi Detail Pada Popup Policy Line\n- Bab\n- Pasal\n- Status\n- Isi Pasal\n- Dasar Hukum\n- Catatan"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Klik Simpan",
-        "pathAction": "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan Company Policy - 01/000001/KP/HRBP/08/2026"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Review Peraturan Perusahaan",
-        "pathAction": "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Approve Dokumen Peraturan Perusahaan",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Rejected Dokumen Peraturan Perusahaan",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      }
-    ]
-  },
-  {
-    "id": "terminasi",
-    "category": "layanan",
-    "badge": "Sheet 19",
-    "title": "19. Terminasi",
-    "subtitle": "Modul: HR Legal - Website • Fitur: Dokumen Arsip",
-    "defaultOpen": false,
-    "rows": [
-      {
-        "tcId": "TC-ID001",
-        "stepDescription": "Buka Modul HR Legal - Website",
-        "pathAction": "1. Akses URL https://dev-hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu PHK/Terminasi Karyawan"
-      },
-      {
-        "tcId": "TC-ID002",
-        "stepDescription": "Membuat / Menambahakan PHK/Terminasi Karyawan",
-        "pathAction": "1. Klik Button New\n2. Isi Detail Form Monitoring Peraturan Perusahaan\n3. Isi Tab Employee Information\n- NIK Karyawan\n- Nama Lengkap\n- Jabatan\n- Organisasi\n- Departemen\n- Area\n- Status Kepegawaian\n- STSP\n- Bulan\n- Tahun\n- Kategori\n4. Isi Terminasi Details\n- Tanggal Pelanggaran\n- Tanggal Efektif PHK\n- Tanggal Terbit Surat\n- Keterangan\n- Email\n- No HP"
-      },
-      {
-        "tcId": "TC-ID003",
-        "stepDescription": "Klik Simpan",
-        "pathAction": "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan Employee Termination - 01/000001/PHK/HRBP/10/2026"
-      },
-      {
-        "tcId": "TC-ID004",
-        "stepDescription": "Review Dokumen Arsip",
-        "pathAction": "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review"
-      },
-      {
-        "tcId": "TC-ID005",
-        "stepDescription": "Approve Dokumen PHK/Terminasi Karyawan",
-        "pathAction": "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled"
-      },
-      {
-        "tcId": "TC-ID006",
-        "stepDescription": "Rejected Dokumen PHK/Terminasi Karyawan",
-        "pathAction": "1. Klik Button Reject\n2. Maka Status menjadi Rejected"
-      }
-    ]
-  }
-];
+    <!-- Manual Guide Data & Accordion Logic -->
+    <script>
+      const MANUAL_SECTIONS = [
+        {
+          id: "panduan_public_user",
+          category: "umum",
+          badge: "Public User (Website)",
+          title: "Panduan Pengajuan Layanan oleh Public User (Menu Services)",
+          subtitle:
+            "Daftar menu layanan yang dapat diakses & diajukan langsung oleh Public User melalui https://mybintang.co.id/legal/",
+          defaultOpen: false,
+          steps: [
+            {
+              stepTitle: "Step 1 – Akses Website Legal & Menu Services",
+              actions: [
+                "Buka Browser (Chrome / Firefox / Edge).",
+                "Akses URL Website Legal: <code>https://mybintang.co.id/legal/</code>.",
+                "Pada navigasi atas, arahkan kursor atau klik menu <strong>Services</strong> untuk melihat seluruh layanan yang tersedia bagi Public User (Requester).",
+              ],
+            },
+            {
+              stepTitle:
+                "Step 2 – Daftar Menu Services yang Dapat Diakses Public User",
+              actions: [
+                "<strong>Indikasi Pelanggaran</strong> &ndash; mencakup pengajuan <em>Indikasi Pelanggaran Karyawan</em> dan <em>Indikasi Pelanggaran Mitra</em>.",
+                "<strong>Manajemen Perubahan Level Status</strong> &rarr; Submenu <strong>Demosi Karyawan</strong> &amp; <strong>Pengangkatan Karyawan Tidak Tetap (PKWTT)</strong>.",
+                "<strong>Penyusunan Perjanjian</strong> &rarr; Submenu <strong>Perjanjian Perusahaan</strong> &amp; <strong>Perjanjian Kerja</strong>.",
+                "<strong>Permintaan Dokumen dan Legalisasi Dokumen</strong> &rarr; Submenu <strong>Dokumen Perusahaan</strong> &amp; <strong>Legalisasi Dokumen</strong>.",
+                "<strong>Legal Review</strong>.",
+                "<strong>Perkara dan pendapat hukum</strong>.",
+                "<strong>Komunikasi Eksternal</strong>.",
+                "<strong>Perizinan</strong>.",
+                "<strong>Konsultasi dan Bantuan Lain</strong>.",
+              ],
+            },
+            {
+              stepTitle: "Step 3 – Baca S&K, Isi Form & Submit Pengajuan",
+              actions: [
+                "Baca terlebih dahulu detail <strong>Syarat &amp; Ketentuan (S&amp;K)</strong> pada halaman layanan yang dipilih, lalu klik tombol <strong>Form</strong> menuju halaman pengisian.",
+                "Isi seluruh field wajib yang memiliki tanda (<code>*</code>) dengan data yang benar dan valid, unggah lampiran pendukung (jika diminta), dan bubuhkan <strong>Tanda Tangan Pengaju</strong>.",
+                "Klik tombol <strong>Kirim / Submit</strong> hingga muncul pop-up konfirmasi berhasil, lalu klik <strong>OK</strong>.",
+                "Data pengajuan otomatis masuk ke sistem Odoo HR Legal dan Public User akan menerima <strong>notifikasi email</strong> saat pengajuan terkirim serta saat dokumen di-<strong>Approve</strong> atau di-<strong>Reject</strong> oleh tim HR/Legal.",
+              ],
+            },
+          ],
+        },
+        {
+          id: "update_sk",
+          category: "umum",
+          badge: "Admin WordPress",
+          title: "Cara Update Detail S&K pada Website",
+          subtitle:
+            "Panduan mengubah Syarat & Ketentuan pada halaman layanan di WordPress Legal",
+          defaultOpen: false,
+          steps: [
+            {
+              stepTitle: "Akses Halaman Admin WordPress Legal",
+              actions: [
+                "Buka Browser (Chrome / Firefox / Edge).",
+                "Akses URL: <code>https://mybintang.co.id/legal/wp-admin/</code>.",
+                "Masukkan <strong>Username</strong> dan <strong>Password</strong> admin, lalu klik <strong>Log In</strong>.",
+              ],
+            },
+            {
+              stepTitle: "Pilih Halaman & Update Detail S&K",
+              actions: [
+                "Pada menu Sidebar sebelah kiri, klik menu <strong>Pages</strong>.",
+                'Cari dan pilih Page dengan judul layanan terkait yang <strong>tidak mengandung kata "form"</strong>.',
+                "Isi atau perbarui detail <strong>Syarat &amp; Ketentuan (S&amp;K)</strong> sesuai kebijakan terbaru.",
+                "Klik tombol <strong>Update / Save</strong> di pojok kanan atas untuk menyimpan perubahan.",
+              ],
+            },
+          ],
+        },
+        {
+          id: "panduan_hr_legal",
+          category: "umum",
+          badge: "User HR/Legal (Odoo)",
+          title:
+            "Panduan Penggunaan User HR/Legal (Create New, Review, Approve & Reject di Odoo)",
+          subtitle:
+            "Alur pengajuan baru oleh User Role Legal di dev-hr.mybintang.co.id serta pemeriksaan laporan masuk hingga keputusan akhir",
+          defaultOpen: false,
+          steps: [
+            {
+              stepTitle: "Step 1 – Login ke Sistem Odoo",
+              actions: [
+                "Buka sistem Odoo melalui URL: <code>https://app.mybintang.co.id/web/</code> (atau <code>https://hr.mybintang.co.id/</code> untuk environment HR/Legal).",
+                "Masukkan <strong>Email</strong> dan <strong>Password</strong> akun HR/Legal, lalu klik <strong>Login</strong>.",
+              ],
+            },
+            {
+              stepTitle:
+                "Step 2 – Create New (All Menu) oleh User Role Legal di dev-hr.mybintang.co.id",
+              actions: [
+                "Akses URL <code>https://hr.mybintang.co.id/</code> dan login menggunakan akun Odoo role <strong>HR/Legal</strong>.",
+                "Buka Modul <strong>HR Legal - Website</strong>, lalu pilih menu layanan terkait (Indikasi Pelanggaran, Manajemen Perubahan Level / Demosi &amp; Pengangkatan, Penyusunan Perjanjian, Permintaan Dokumen &amp; Legalisasi, Perizinan, atau menu Lainnya seperti Legal Review, Perkara &amp; Pendapat Hukum, Komunikasi Eksternal, Konsultasi, HKI, Investigasi Internal, Dokumen Arsip, Monitoring Kepatuhan, Peraturan Perusahaan, dan Terminasi).",
+                "Klik tombol <strong>Baru / New</strong> pada list view menu yang dipilih.",
+                "Lengkapi seluruh tab form pengajuan sesuai jenis menu (Basic Information, Requester Information, detail objek/perkara, dan lampiran), lalu klik <strong>Simpan</strong> hingga nomor dokumen terbentuk otomatis.",
+                "Lanjutkan proses verifikasi dengan klik <strong>Review</strong> &rarr; <strong>Approve</strong> &rarr; <strong>On Progress</strong> &rarr; isi tab Manajemen &rarr; pilih status akhir (<em>Need Revision / Completed / Closed / Cancelled</em>) atau klik <strong>Reject</strong>.",
+              ],
+            },
+            {
+              stepTitle: "Step 3 – Cek Notifikasi Laporan Masuk",
+              actions: [
+                "Klik ikon <strong>Notifikasi (Jam / Aktivitas)</strong> pada top bar untuk melihat jumlah dan jenis laporan terbaru yang masuk.",
+                "Klik item notifikasi tersebut untuk langsung membuka halaman daftar/detail laporan.",
+              ],
+            },
+            {
+              stepTitle: "Step 4 – Membuka Menu Laporan Website Legal",
+              actions: [
+                "Klik Modul <strong>Bintang</strong> pada menu utama Odoo.",
+                "Pilih menu <strong>HR Legal - Website</strong> untuk melihat seluruh sub-menu pengajuan (Indikasi Pelanggaran, Demosi Karyawan, Pengangkatan Karyawan Tidak Tetap, Penyusunan Perjanjian, Dokumen Perusahaan, Legalisasi Dokumen, Legal Review, Perkara &amp; Pendapat Hukum, Komunikasi Eksternal, Perizinan, Konsultasi, HKI, Investigasi Internal, Dokumen Arsip, Monitoring Kepatuhan, Peraturan Perusahaan, dan Terminasi).",
+              ],
+            },
+            {
+              stepTitle: "Step 5 – Membuka Detail & Melakukan Review Laporan",
+              actions: [
+                "Klik salah satu record laporan pada daftar list sub-menu yang dipilih.",
+                "Klik tombol <strong>Review</strong> sehingga status pengajuan berubah menjadi <strong>Under Review</strong>.",
+                "Periksa kelengkapan data isian serta unduh (download) dokumen attachment yang dilampirkan requester.",
+              ],
+            },
+            {
+              stepTitle: "Step 6 – Keputusan Laporan (Approve / Reject)",
+              actions: [
+                "<strong>Jika Valid (Approve):</strong> Klik tombol <strong>Approve</strong> &rarr; masukkan catatan/alasan persetujuan &rarr; status berubah menjadi <strong>Approved</strong> &rarr; pada bagian Log Catatan klik <strong>Tandai Selesai</strong>.",
+                "<strong>Jika Tidak Valid / Data Kurang (Reject):</strong> Klik tombol <strong>Reject</strong> &rarr; masukkan alasan penolakan &rarr; status berubah menjadi <strong>Rejected</strong> &rarr; pada bagian Log Catatan klik <strong>Tandai Selesai</strong>.",
+                "Setelah di-Approve atau di-Reject, sistem otomatis mengirimkan <strong>notifikasi email</strong> hasil keputusan ke alamat email Requester.",
+              ],
+            },
+          ],
+        },
+        {
+          id: "dashboard_hr_legal",
+          category: "umum",
+          badge: "Monitoring",
+          title: "Dashboard HR/Legal",
+          subtitle:
+            "Monitoring rekapitulasi dan status seluruh pengajuan layanan legal secara real-time",
+          defaultOpen: false,
+          steps: [
+            {
+              stepTitle: "Akses Dashboard HR/Legal di Odoo",
+              actions: [
+                "Login ke Odoo (<code>https://app.mybintang.co.id/web/</code>) dan buka Modul <strong>Bintang</strong>.",
+                "Pilih menu <strong>HR Legal - Website</strong>.",
+                "Klik sub-menu <strong>Dashboard</strong> untuk memantau statistik pengajuan berdasarkan status (Draft, Submitted, Under Review, Approved, Rejected) dan kategori layanan.",
+              ],
+            },
+          ],
+        },
+        {
+          id: "indikasi_pelanggaran_karyawan",
+          category: "layanan",
+          badge: "Sheet 1",
+          title: "1. Indikasi Pelanggaran Karyawan",
+          subtitle:
+            "Modul: HR Legal - Website • Fitur: Website Legal - Indikasi Pelanggaran Karyawan",
+          defaultOpen: true,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Indikasi Pelanggaran\n4. Pilih Menu Indikasi Pelanggaran Karyawan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat Laporan Indikasi Pelanggaran Karyawan",
+              pathAction:
+                "1. Klik Button Baru\n2. Isi Form Indikasi Pelanggaran Karyawan\n3. Isi Tab Reporter Information, Reported Employee Information, Violation Information, Witnesses & Evidence, Action Recommendations, Manajemen Dokumen",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Mengisi Tab Reporter Information",
+              pathAction:
+                "1. Klik Tab Reporter Information\n2. Isi Field Inputan :\n• Email Pelapor \n• Unit Bisnis \n• Nama Lengkap Pelapor \n• Jabatan Pelapor \n• NIK Karyawan (Pelapor) \n• Lokasi Kerja Pelapor \n• Tipe Hubungan Pelapor \n• Tanda Tangan Digital",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Mengisi Tab Reported Employee Information",
+              pathAction:
+                "1. Klik Tab Reported Employee Information \n2. Isi Field Inputan :\n• Tanggal Pemeriksaan Karyawan\n• Nama Lengkap Karyawan (Terlapor)\n• NIK Karyawan (Terlapor)\n• Jabatan Karyawan (Terlapor)\n• Departemen Karyawan (Terlapor)",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Mengisi Tab Violation Information",
+              pathAction:
+                "1. Klik Tab Violation Information\n2. Isi Field Inputan :\n• Sumber Informasi Pelanggaran\n• Investigasi Awal Dilakukan?\na. VIOLATION DETAILS (5W 1H)\n• Apa - Pelanggaran yang Dilakukan\n• Kapan - Pelanggaran Terjadi\n• Dimana - Lokasi Pelanggaran\n• Siapa - Orang yang Melakukan\n• Kenapa - Alasan Pelanggaran\n• Bagaimana - Kronologi Detail\nb. ADDITIONAL INFORMATION\n• Informasi/Catatan Tambahan\n• Bukti yang Dimiliki",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Mengisi Tab Witnesses & Evidence",
+              pathAction:
+                "1. Klik Tab Witnesses & Evidence\n2. Isi Field Inputan :\na. WITNESS 1\n• Nama Lengkap Saksi 1\n• Keterangan Saksi 1\nb. WITNESS 2\n• Nama Lengkap Saksi 2\n• Keterangan Saksi 2\nc. File Evidence\n• Upload File Evidence",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Mengisi Tab Action Recommendations",
+              pathAction:
+                "1. Klik Tab Aciton Recommendations\n2. Isi Field Inputan :\n• Rekomendasi Tindakan Sementara",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Simpan Form",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Indikasi Pelanggaran Pekerja - 01/___/IDP/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Maka Ketika Approve Public User mendapatkan Notif berupa email\n3. Klik Button On Progress\n4. Isi Tab Manajemen\nA. PERUBAHAN JABATAN\n- Jabatan Lama\n- Jabatan Baru\n- Jenis Perubahan\n- Jumlah Perpanjangan PKWT\nB. RIWAYAT DAN KEPATUHAN\n- Surat Peringatan Aktif\n- Kasus indisipliner dalam proses investigasi\n- Tingkat Kehadiran (kecuali absen yang diatur dalam perusahaan)\n- Riwayat Pelanggaran (dalam satu tahun terakhir)\nC. EVALUASI KINERJA\n- Nilai Skor Evaluasi Kinerja Periode Terakhir\n- Konsistensi Kinerja 2 Tahun Terakhir (berdasarkan skor)\n- Nilai hasil assessment\n- Nilai hasil presentasi\n- Total Nilai\n- Ketersediaan formasi/headcount\n- Keterangan\n- Catatan\n5. Setelah Mengisi Tab Management, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID010 dan TC-ID011 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "indikasi_pelanggaran_mitra",
+          category: "layanan",
+          badge: "Sheet 2",
+          title: "2. Indikasi Pelanggaran Mitra",
+          subtitle:
+            "Modul: HR Legal - Website • Fitur: Website Legal - Indikasi Pelanggaran Mitra",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Indikasi Pelanggaran\n4. Pilih Menu Indikasi Pelanggaran Mitra Usaha",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription:
+                "Membuat Laporan Indikasi Pelanggaran Mitra Usaha",
+              pathAction:
+                "1. Klik Button Baru\n2. Isi Form Indikasi Pelanggaran Mitra Usaha\n3. Isi Tab Reporter Information, Vendor Information, Violation Information, Witnesses & Evidence, Action Recommendations, Manajemen Dokumen",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Mengisi Tab Reporter Information",
+              pathAction:
+                "1. Klik Tab Reporter Information\n2. Isi Field Inputan :\n• Email Pelapor \n• Unit Bisnis \n• Nama Lengkap Pelapor \n• Jabatan Pelapor \n• NIK Karyawan (Pelapor) \n• Lokasi Kerja Pelapor\n• Tanda Tangan Digital",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Mengisi Tab Vendor Information",
+              pathAction:
+                "1. Klik Tab Reported Employee Information \n2. Isi Field Inputan :\n• Nama Mitra Usaha   \n• Alamat Mitra Usaha   \n• Jenis Kerjasama   \n• Nomor Perjanjian   \n• Judul Perjanjian",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Mengisi Tab Violation Information",
+              pathAction:
+                "1. Klik Tab Violation Information\n2. Isi Field Inputan :\n• Sumber Informasi Pelanggaran\n• Investigasi Awal Dilakukan?\na. VIOLATION DETAILS (5W 1H)\n• Apa - Pelanggaran yang Dilakukan\n• Kapan - Pelanggaran Terjadi\n• Dimana - Lokasi Pelanggaran\n• Siapa - Orang yang Melakukan\n• Kenapa - Alasan Pelanggaran\n• Bagaimana - Kronologi Detail\nb. ADDITIONAL INFORMATION\n• Informasi/Catatan Tambahan\n• Bukti yang Dimiliki",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Mengisi Tab Witnesses & Evidence",
+              pathAction:
+                "1. Klik Tab Witnesses & Evidence\n2. Isi Field Inputan :\na. WITNESS 1\n• Nama Lengkap Saksi 1\n• Keterangan Saksi 1\nb. WITNESS 2\n• Nama Lengkap Saksi 2\n• Keterangan Saksi 2\nc. File Evidence\n• Upload File Evidence",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Mengisi Tab Action Recommendations",
+              pathAction:
+                "1. Klik Tab Aciton Recommendations\n2. Isi Field Inputan :\n• Rekomendasi Tindakan Sementara",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Simpan Form",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Indikasi Pelanggaran Mitra Usaha - 01/___/IDM/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen\n4. Pilih Opsi Tindak Lanjut\na. Investigasi\nb. Pemutusan Hubungan Kerja\n5. Setelah Mengisi Tab Management, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID010 dan TC-ID011 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "demosi_karyawan",
+          category: "layanan",
+          badge: "Sheet 3",
+          title: "3. Demosi Karyawan",
+          subtitle:
+            "Modul: HR Legal - Website • Fitur: Website Legal - Demosi Karyawan",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Manajemen Perubahaan Level\n4. Klik Submenu Manajemen Demosi Karyawan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat Laporan Demosi Karyawan",
+              pathAction:
+                "1. Klik Button New\n2. Isi Form Employee Demotion Form\n3. Isi Tab Basic Information, Requester Information, Employee Demotion Information, Demotion Reason, Form Submission, Demotion Management",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Mengisi Tab Basic Information",
+              pathAction:
+                "1. Klik Tab Basic Information\n2. Isi Filed Inputan : \n- Email Pemohon\n- Unit Bisnis",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Mengisi Tab Requester Information",
+              pathAction:
+                "1. Klik Tab Requester Information\n2. Isi Form Field Inputan :\n- Nama Lengkap Pemohon\n- NIK Karyawan\n- Jabatan Pemohon\n- Departement Pemohon\n- Tanda Tangan Digital",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Mengisi Tab Employee Demotion Information",
+              pathAction:
+                "1. Klik Tab Employee Demotion Information\n2. Isi Form Field Inputan : \n- Nama Lengkap Karyawan\n- NIK Karyawan\n- Posisi Saat Ini Karyawan\n- Tanggal Mulai Kerja\n- Tanggal Berakhir Kerja\n- Status Kerja Karyawan",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Mengisi Tab Demotion Reason",
+              pathAction:
+                "1. Klik Tab Demotion Reason\n2. Isi Alasan Demosi\n3. Isi Notes",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Mengisi Tab Submission",
+              pathAction:
+                "1. Klik Tab Submission\n2. Upload Pengajuan Form Demosi",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Simpan Form",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Demosi - 01/___/DMS/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Demotion Manajement \n- Jabatan Lama \n- Jabatan Baru \n- Jenis Perubahan \n- Tanggal Efektif \n- Dasar Perubahan \n- Nomor SK/Surat Divisi \n- Keterangan\n4. Setelah Mengisi Tab Management, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "-",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID010 dan TC-ID011 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "pengangkatan_karyawan_tidak_tetap",
+          category: "layanan",
+          badge: "Sheet 4",
+          title: "4. Pengangkatan Karyawan Tidak Tetap",
+          subtitle:
+            "Modul: HR Legal • Fitur: Website Legal - Pengangkatan Karyawan Tidak Tetap",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Manajemen Perubahaan Level\n4. Klik Submenu Manajemen Demosi Karyawan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription:
+                "Membuat Laporan Pengangkatan Karyawan Tidak Tetap",
+              pathAction:
+                "1. Klik Button New\n2. Isi Form Pengangkatan Karyawan Tidak Tetap\n3. Isi Tab Basic Information, Requester Information, Employee Demotion Information, Demotion Reason, Form Submission, Demotion Management",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Mengisi Tab Requester Information",
+              pathAction:
+                "1. Klik Tab Requester Information\n2. Isi Form Field Inputan :\n- Email Pemohon\n- Unit Bisnis\n- Nama Lengkap Pemohon\n- Jabatan Pemohon\n- NIK Pemohon\n- Departemen Pemohon\n- Tanda Tangan Digital",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Mengisi Tab Employee Information",
+              pathAction:
+                "1. Klik Tab Employee Information\n2. Isi Form Field Inputan : \n- Nama Lengkap Karyawan\n- NIK Karyawan\n- Jabatan Karyawan\n- Departemen Karyawan\n- Tanggal Mulai Kerja\n- Tanggal Berakhir Kontrak\n- Lama Masa Kerja\n- Upload File Rekap Evaluasi Kontrak",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Simpan Form",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya PKWTT - 01/___/PKWTT/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Perubahaan\n- Jabatan Lama \n- Jabatan Baru \n- Jenis Perubahan \n- Tanggal Efektif \n- Dasar Perubahan \n- Nomor SK/Surat Divisi \n- Keterangan\n4. Setelah Mengisi Tab Management, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID010 dan TC-ID011 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "penyusunan_perjanjian_perusahaan",
+          category: "layanan",
+          badge: "Sheet 5",
+          title: "5. Penyusunan Perjanjian - Perjanjian Perusahaan",
+          subtitle: "Modul: HR Legal • Fitur: Penyusunan Perjanjian Perusahaan",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Public User Akses Website Legal",
+              pathAction:
+                "1. Public User Akses URL : https://mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Penyusunan Perjanjian\n4. Pilih Submenu Form Perjanjian Perusahaan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Public User Mengisi Form Perjanjian Perusahaan",
+              pathAction:
+                "1. Public User Mengisi Form Perjanjian Perusahaan\n2. Mengisi Informasi Umum\n3. Data User Pengaju\n4. Informasi Umum\n5. Pernyataan\n6. Tanda Tangan Pengaju",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Public User Submit Pengajuan",
+              pathAction:
+                "1. Klik Button Kirim Permintaan Penyusunan Perjanjian\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "User Legal Akses Website Odoo Mybintang",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Penyusunan Perjanjian\n4. Klik Submenu Perjanjian Perusahaan",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription:
+                "Proses Tindak Lanjut Dokumen yang sudah disubmit",
+              pathAction:
+                "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Perjanjian\n- Nama Vendor\n- Alamat\n- Jenis Layanan/Jasa/Barang\n- Mulai Perjanjian\n- Akhir Perjanjian\n- Reminder\n- Status Kerjasama\n- Tanggal Bulan Tahun Dibuat\n- Keterangan\n- Korespondensi (Kontak/Email/Fax)\n- Catatan\n- Arsip Dokumen Legalitas Vendor\n- Mata Uang\n- Nilai Kontrak\n- Metode Pembayaran\n- Invoice\n- Addendum\n- PIC Internal\n- PIC Eksternal\n- Link Arsip Perjanjian\n4. Setelah Mengisi Tab Managemen Perjanjian, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Create New Perjanjian Perusahaan via Odoo",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Penyusunan Perjanjian\n4. Klik Submenu Perjanjian Perusahaan",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Mengisi Form Odoo Menu Perjanjian Perusahaan",
+              pathAction:
+                "1. Klik Button New\n2. Isi Form Perjanjian Perusahaan\n3. Isi Tab Basic Information, Requester Information, Contract Details, Attachments",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Mengisi Tab Basic Information",
+              pathAction:
+                "1. Klik Tab Basic Information\n2. Isi Form Field Inputan :\n- Email Pemohon\n- Unit Bisnis",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Mengisi Requester Information",
+              pathAction:
+                "1. Klik Tab Requester Information\n2. Isi Form Field Inputan :\n- Nama Lengkap Pemohon\n- NIK Pemohon\n- Jabatan Pemohon\n- Departemen Pemohon\n- Tanda Tangan Digital",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Mengisi Tab Contract Details",
+              pathAction:
+                "1. Klik Tab Contract Details\n2. Isi Form Field Inputan :\n- Draf Kontrak Tersedia\n- Jenis Penyusunan Kontrak\n- Perlu NDA\n- Tanggal Penandatanganan Perjanjian\n- Jenis Mitra Usaha",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Mengisi Tab Attachments",
+              pathAction:
+                "1. Klik Tab Attachments\n2. Isi Form Field Inputan\n- Lampiran",
+            },
+            {
+              tcId: "TC-ID014",
+              stepDescription: "Simpan Form",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Penyusunan Perjanjian Perusahan - 01/___/LD/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Perjanjian\n- Nama Vendor\n- Alamat\n- Jenis Layanan/Jasa/Barang\n- Mulai Perjanjian\n- Akhir Perjanjian\n- Reminder\n- Status Kerjasama\n- Tanggal Bulan Tahun Dibuat\n- Keterangan\n- Korespondensi (Kontak/Email/Fax)\n- Catatan\n- Arsip Dokumen Legalitas Vendor\n- Mata Uang\n- Nilai Kontrak\n- Metode Pembayaran\n- Invoice\n- Addendum\n- PIC Internal\n- PIC Eksternal\n- Link Arsip Perjanjian\n4. Setelah Mengisi Tab Managemen Perjanjian, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID017",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID018",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID011 dan TC-ID012 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID019",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID008 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "penyusunan_perjanjian_kerja",
+          category: "layanan",
+          badge: "Sheet 6",
+          title: "6. Penyusunan Perjanjian - Perjanjian Kerja",
+          subtitle: "Modul: HR Legal • Fitur: Penyusunan Perjanjian Kerja",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Public User Akses Website Legal",
+              pathAction:
+                "1. Public User Akses URL : https://mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Penyusunan Perjanjian\n4. Pilih Submenu Form Perjanjian Kerja",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Public User Mengisi Form Perjanjian Kerja",
+              pathAction:
+                "1. Data Pengaju\n2. Informasi Karyawan yang Akan Dibuatkan Kontrak\n3. Tanda Tangan Pengaju",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Public User Submit Pengajuan",
+              pathAction:
+                "1. Klik Button Kirim Pengajuan Penyusunan Perjanjian Kerja\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "User Legal Akses Website Odoo Mybintang",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Penyusunan Perjanjian\n4. Klik Submenu Perjanjian Kerja",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription:
+                "Proses Tindak Lanjut Dokumen yang sudah disubmit",
+              pathAction:
+                "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Melengkapi Detail Laporan Perjanjian Kerja",
+              pathAction:
+                "1. Pastikan Data pada Tab Personal Data, Contract Information, Emergency Contact, Work Assignment, Document Upload dan Recruitment Details. Telah Diisi",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Personal Data\n4. Isi Tab Contract Information\n5. Isi Tab Emergency Contract\n6. Work Assignment\n7. Document Upload\n8. Recruitment Details\n9. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Create New Perjanjian Kerja via Odoo",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Penyusunan Perjanjian\n4. Klik Submenu Perjanjian Kerja",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Mengisi Form Odoo Menu Perjanjian Kerja",
+              pathAction:
+                "1. Klik Button New\n2. Isi Form Perjanjian Kerja\n3. Isi Tab Basic Information, Requester Information, Contract Details, Attachments",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Mengisi Laporan Perjanjian Kerja",
+              pathAction:
+                "1. Pastikan Data pada Tab berikut telah terisi : \n- Tab Requester Information\n- Tab Personal Data\n- Tab Contract Information\n- Tab Emergency Contact \n- Tab Work Assignment\n- Tab Document Upload  \n- Tab Recruitment Details",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Simpan Document",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Penyusunan Perjanjian Kerja- 01/___/LDK/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID014",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Mengisi Tab Managemen Perjanjian, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID07 dan TC-ID08 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID017",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "pengajuan_dokumen_perusahaan",
+          category: "layanan",
+          badge: "Sheet 7",
+          title: "7. Pengajuan Dokumen Perusahaan",
+          subtitle: "Modul: HR Legal • Fitur: Pengajuan Dokumen Perusahaan",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Public User Akses Website Legal",
+              pathAction:
+                "1. Public User Akses URL : https://mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Permintaan Dokumen dan Legalisasi Dokumen\n4. Pilih Submenu Dokumen Perusahaan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription:
+                "Public User Mengisi Form Pengajuan Dokumen Perusahaan",
+              pathAction:
+                "1. Informasi Pengajuan\n2. Data Pemohon\n3. Permintaan Dokumen Perusahaan\n4. Tanda Tangan Pengaju",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription:
+                "Public User Submit Pengajuan Dokumen Perusahaan",
+              pathAction:
+                "1. Klik Button Kirim Permintaan Dokumen\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "User Legal Akses Website Odoo Mybintang",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Permintaan Dokumen Dan Legalisasi Dokumen\n4. Klik Submenu Dokumen Perusahaan",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription:
+                "Proses Tindak Lanjut Dokumen yang sudah disubmit",
+              pathAction:
+                "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription:
+                "Melengkapi Detail Laporan Perjanjian Perusahaan",
+              pathAction:
+                "1. Pastikan Data pada Tab Requester Information, Document Request pastikan sudah valid",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document dan isi inputan :\n- Cabang/Toko\n- Kategori\n- Jenis Dokumen\n- Keperluan\n- Status\n- Keterangan\n4. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Create New Dokumen Perusahaan via Odoo",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Permintaan Dokumen dan Legalisasi Dokumen\n4. Klik Submenu Dokumen Perusahaan",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Mengisi Form Odoo Menu Dokumen Perusahaan",
+              pathAction:
+                "1. Klik Button New \n2. Isi Form Dokumen Perusahaan\n3. Isi Tab Requester Information, Document Requester",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Simpan Document",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Permintaan Dokumen  - 01/___/DOC/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document dan isi inputan :\n- Cabang/Toko\n- Kategori\n- Jenis Dokumen\n- Keperluan\n- Status\n- Keterangan\n4. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID014",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID14 dan TC-ID013 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID004 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "pengajuan_legalisasi_dokumen",
+          category: "layanan",
+          badge: "Sheet 8",
+          title: "8. Pengajuan Legalisasi Dokumen",
+          subtitle:
+            "Modul: HR Legal • Fitur: Pengajuan Legalisasi Dokumen ( Web & Odoo )",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Public User Akses Website Legal",
+              pathAction:
+                "1. Public User Akses URL : https://mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Permintaan Dokumen dan Legalisasi Dokumen\n4. Pilih Submenu Pengajuan Legalisasi Dokumen",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription:
+                "Public User Mengisi Form Pengajuan Legalisasi Dokumen",
+              pathAction:
+                "1. Informasi Pengajuan\n2. Data Pemohon\n3. Informasi Legalisasi\n4. Tanda Tangan Pengaju",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription:
+                "Public User Submit Pengajuan Legalisasi Dokumen",
+              pathAction:
+                "1. Klik Button Kirim Permohonan Legalisasi\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "User Legal Akses Website Odoo Mybintang",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Permintaan Dokumen Dan Legalisasi Dokumen\n4. Klik Submenu Legalisasi Dokumen",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription:
+                "Proses Tindak Lanjut Dokumen yang sudah disubmit",
+              pathAction:
+                "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Melengkapi Detail Laporan Perjanjian Kerja",
+              pathAction:
+                "1. Pastikan Data pada Tab Requester Information, Legalization Information pastikan sudah valid",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document dan isi inputan :\n- Cabang\n- Jenis Dokumen\n- Nomor Dokumen\n- Keperluan\n- Status\n- Keterangan\n4. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Create New Legalisasi Dokumen via Odoo",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Permintaan Dokumen dan Legalisasi Dokumen\n4. Klik Submenu Legalisasi Dokumen",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Mengisi Form Odoo Menu Legalisasi Dokumen",
+              pathAction:
+                "1. Klik Button New \n2. Isi Form Legalisasi Dokumen\n3. Isi Tab Requester Information, Legalization Information",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Simpan Document",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Legalisasi Dokumen - 01/___/LGD/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document dan isi inputan :\n- Cabang\n- Jenis Dokumen\n- Nomor Dokumen\n- Keperluan\n- Status\n- Keterangan\n4. Setelah Mengisi Tab Tersebut, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID014",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID13 dan TC-ID014 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID004 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "legal_review",
+          category: "layanan",
+          badge: "Sheet 9",
+          title: "9. Legal Review",
+          subtitle:
+            "Modul: HR Legal • Fitur: Pengajuan Legal Review ( Web & Odoo )",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Legal Review",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat Baru Dokumen Legal Review via Odoo",
+              pathAction:
+                "1. Klik Button New\n2. Isi Legal Review\n3. Isi Tab Basic Information, Requester Information, Review Details, PIC and Attachments",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Mengisi Tab Basic Information",
+              pathAction:
+                "1. Klik Tab Basic Information\n2. Isi Form Field Inputan :\n- Email Pemohon\n- Unit Bisnis",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Mengisi Tab Requester Information",
+              pathAction:
+                "1. Klik Tab Employee Information\n2. Isi Form Field Inputan : \n- Nama Lengkap Pemohon\n- Jabatan Pemohon\n- NIK Pemohon\n- Departement Pemohon\n- Tanda Tangan Digital",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Mengisi Tab Review Details",
+              pathAction:
+                "1. Klik Tab Review Details\n2. Isi Form Field Inputan :\n- Jenis Dokumen\n- Nama Perusahaan Mitra\n- Nomor Perjanjian\n- Jenis Kerja Sama\n- Iterasi Review\n- Perlu Meeting\n- Informasi Tambahan",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Mengisi Tab PIC and Attachments",
+              pathAction:
+                "1. Klik Tab PIC and Attachments \n2. Isi Form Field Inputan :\n- Nama PIC Internal\n- Jabatan PIC Internal\n- Email PIC Internal\n- No. HP PIC Internal\n- PIC Korespondensi\n- Nama PIC Eksternal\n- Jabatan PIC Eksternal\n- Email PIC Eksternal\n- No. HP PIC Eksternal\nATTACHMENTS\n- File Form Pengajuan\n- Lampiran Draf Review",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Simpan Form",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Permintaan Review Dokumen Hukum - 01/___/LR/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Review Result\n- Hasil Review\n- Catatan Review\n- Keterangan\n4. Setelah Mengisi Tab Review Result, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID09 dan TC-ID010 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "perkara_dan_pendapat_hukum",
+          category: "layanan",
+          badge: "Sheet 10",
+          title: "10. Perkara dan Pendapat Hukum",
+          subtitle:
+            "Modul: HR Legal • Fitur: Perkara dan Pendapat Hukum ( Web & Odoo )",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Public User Akses Website Legal",
+              pathAction:
+                "1. Public User Akses URL : https://mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Perkara dan Pendapat Hukum",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription:
+                "Public User Mengisi Form Permintaan Perkara dan Pendapat Hukum",
+              pathAction:
+                "1. Informasi Umum\n2. Data Requester\n3. Informasi Masalah atau Isu yang Dihadapi\n4. Tanda Tangan Pengaju",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription:
+                "Public User Submit Permintaan Perkara dan Pendapat Hukum",
+              pathAction:
+                "1. Klik Button Kirim Permohonan\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "User Legal Akses Website Odoo Mybintang",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Pengajuan Perkara dan Pendapat Hukum",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription:
+                "Proses Tindak Lanjut Dokumen yang sudah disubmit",
+              pathAction:
+                "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription:
+                "Melengkapi Detail Laporan Permintaan Perkara dan Pendapat Hukum",
+              pathAction:
+                "1. Pastikan Data pada Tab Basic Information, Requester Information, Legal Issue Details, Questions and Attachments sudah terisi",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Tindakan dan Inputan Field berikut :\n- Nama Pihak/Karyawan/Vendor\n- PIC\n- Departemen\n- Tanggal Tindakan\n- Risiko\n- Mata Uang\n- Estimasi Biaya\n- Target Penyelesaian\n- Update Terakhir\nDETAIL TINDAKAN\n- Uraian Singkat Masalah\n- Keputusan Direksi\n- Tindakan 1\n- Rekomendasi\n- Keterangan\n4. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Create New Komunikasi Eksternal via Odoo",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Perkara dan Pendapat Hukum",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription:
+                "Mengisi Form Odoo Menu Perkara dan Pendapat Hukum",
+              pathAction:
+                "1. Klik Button New \n2. Isi Form Perkara dan Pendapat Hukum\n3. Isi Tab Basic Information, Requester Information, Legal Issue Details, Questions and Attachments",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Simpan Document",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Permintaan Pendapat Hukum (Memo Hukum) - 01/___/LO/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Manajemen Tindakan dan Inputan Field berikut :\n- Nama Pihak/Karyawan/Vendor\n- PIC\n- Departemen\n- Tanggal Tindakan\n- Risiko\n- Mata Uang\n- Estimasi Biaya\n- Target Penyelesaian\n- Update Terakhir\nDETAIL TINDAKAN\n- Uraian Singkat Masalah\n- Keputusan Direksi\n- Tindakan 1\n- Rekomendasi\n- Keterangan\n4. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID014",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID013 dan TC-ID014 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID004 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "komunikasi_eksternal",
+          category: "layanan",
+          badge: "Sheet 11",
+          title: "11. Komunikasi Eksternal",
+          subtitle:
+            "Modul: HR Legal • Fitur: Komunikasi Eksternal ( Web & Odoo )",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Public User Akses Website Legal",
+              pathAction:
+                "1. Public User Akses URL : https://mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Permintaan Komunikasi Eksternal",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Public User Mengisi Form Komunikasi Eksternal",
+              pathAction:
+                "1. Informasi Pengajuan\n2. Data Pengaju\n3. Informasi Komunikasi Eksternal\n4. Tanda Tangan Pengaju",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Public User Submit Komunikasi Eksternal",
+              pathAction:
+                "1. Klik Button Kirim Komunikasi Eksternal\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "User Legal Akses Website Odoo Mybintang",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Komunikasi Eksternal",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription:
+                "Proses Tindak Lanjut Dokumen yang sudah disubmit",
+              pathAction:
+                "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Melengkapi Detail Komunikasi Eksternal",
+              pathAction:
+                "1. Pastikan Data pada Tab Basic Information, Requester Information, Eksternal Communication Information dan Incident Detail sudah terisi",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Create New Komunikasi Eksternal via Odoo",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Komunikasi Eksternal",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Mengisi Form Odoo Menu Komunikasi Eksternal",
+              pathAction:
+                "1. Klik Button New \n2. Isi Form Komunikasi Eksternal\n3. Isi Tab Basic Information, Requester Information, Eksternal Communication Information dan Incident Detail",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Simpan Document",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Permintaan Komunikasi Eksternal - 01/___/CE/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID014",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID013 dan TC-ID014 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID004 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "perizinan",
+          category: "layanan",
+          badge: "Sheet 12",
+          title: "12. Perizinan",
+          subtitle: "Modul: HR Legal • Fitur: Perizinan ( Web & Odoo )",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Public User Akses Website Legal",
+              pathAction:
+                "1. Public User Akses URL : https://mybintang.co.id/legal/\n2. Klik Menu Services\n3. Pilih Menu Perizinan\n4. Klik Button Form Permohonan Pengurusan Perizinan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Public User Mengisi Form Perizinan",
+              pathAction:
+                "1. Informasi Umum\n2. Data Requester\n3. Informasi Izin\n4. Tanda Tangan Pengaju",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription:
+                "Public User Submit Permintaan Pengurusan Perizinan",
+              pathAction:
+                "1. Klik Button Permintaan Pengurusan Perizinan\n2. Data Akan Masuk Ke Sistem HR - Legal\n3. Public User Mendapatkan Notif berupa Email",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "User Legal Menambahkan Katergori Perizinan",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Perizinan\n4. Pilih Submenu Kategori\n5. Klik Baru \n6. Isi Kategori yang Ingin Ditambahkan",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "User Legal Akses Website Odoo Mybintang",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Perizinan\n4. Klik Submenu Manajemen Pengajuan Perizinan",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription:
+                "Proses Tindak Lanjut Dokumen yang sudah disubmit",
+              pathAction:
+                "1. Klik Dokumen yang ingin di proses\n2. Klik Button Review, Maka nnti Status Menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Melengkapi Detail Komunikasi Eksternal",
+              pathAction:
+                "1. Pastikan Data pada Tab Basic Information, Requester Information,License Information, Additional Information, Attachments valid dan terisi",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document, Lalu isi Field Inputan berikut :\nLICENSE\n- Kategori Perizinan\n- Nomor Izin\n- Badan Penerbit\n- Dasar Hukum\n- Area\nVALIDITY\n- Masa Berlaku (Tahun/Bulan)\n- Tanggal Terbit\n- Tanggal Berlaku Sampai\n- Status Berlaku\n- Sisa Hari\n- Reminder\n- Status Proses\nHANDLING\n- PIC Internal\n- Vendor / Konsultan\n- Dokumen Tersimpan (Link)\n4. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Create New Pengajuan Perizinan via Odoo",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Pengajuan Perizinan",
+            },
+            {
+              tcId: "TC-ID011",
+              stepDescription: "Mengisi Form Odoo Menu Pengajuan Perizinan",
+              pathAction:
+                "1. Klik Button New \n2. Isi Form Pengajuan Perizinan\n3. Isi Tab Basic Information, Requester Information,License Information, Additional Information, Attachments",
+            },
+            {
+              tcId: "TC-ID012",
+              stepDescription: "Simpan Document",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Perizinan - 01/___/PRM/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID013",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID014",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document, Lalu isi Field Inputan berikut :\nLICENSE\n- Kategori Perizinan\n- Nomor Izin\n- Badan Penerbit\n- Dasar Hukum\n- Area\nVALIDITY\n- Masa Berlaku (Tahun/Bulan)\n- Tanggal Terbit\n- Tanggal Berlaku Sampai\n- Status Berlaku\n- Sisa Hari\n- Reminder\n- Status Proses\nHANDLING\n- PIC Internal\n- Vendor / Konsultan\n- Dokumen Tersimpan (Link)\n4. Setelah Mengisi Detail Form Tersebut, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID014 dan TC-ID015 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID017",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID005 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "konsultasi_dan_bantuan_lain",
+          category: "layanan",
+          badge: "Sheet 13",
+          title: "13. Konsultasi dan Bantuan Lain",
+          subtitle:
+            "Modul: HR Legal • Fitur: Konsultasi dan Bantuan Lainnya ( Web & Odoo )",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Komunikasi Konsultasi",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat Baru Komunikasi Konsultasi via Odoo",
+              pathAction:
+                "1. Klik Button New\n2. Isi Form Consultation Request\n3. Isi Tab Basic Information, Requester Information, Request Details",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Mengisi Tab Basic Information",
+              pathAction:
+                "1. Klik Tab Basic Information\n2. Isi Form Field Inputan :\n- Email Pemohon\n- Unit Bisnis",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Mengisi Tab Requester Information",
+              pathAction:
+                "1. Klik Tab Employee Information\n2. Isi Form Field Inputan : \n- Nama Lengkap Pemohon\n- Jabatan Pemohon\n- NIK Pemohon\n- Departement Pemohon\n- Tanda Tangan Digital",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Mengisi Tab Request Details",
+              pathAction:
+                "1. Klik Tab Review Details\n2. Isi Form Field Inputan :\n- Jenis Permintaan\n- Deksripsi Konsultasi\n- Perlu Meeting?\n- Tanggal Meeting",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Simpan Form",
+              pathAction:
+                "1. Klik Button Simpan\n2. Secara otomatis Terbentuk Nama Dokumennya Konsultasi - 01/___/CSL/HRBP/*Month*/*Year*",
+            },
+            {
+              tcId: "TC-ID008",
+              stepDescription: "Update Status ke Under Review",
+              pathAction: "1. Klik Button Review",
+            },
+            {
+              tcId: "TC-ID009",
+              stepDescription: "Dokumen Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Isi Tab Management Document\nHANDLING INFORMATION\n- Topik Konsultasi/Bantuan\n- PIC Internal\n- Status\nTIMELINE\n- Deadline\n- Tanggal Selesai\nDETAILS\n- Ringkasan Permasalahan\n- Tindak Lanjut\n- Output\n- Risiko\n- Catatan\n4. Setelah Mengisi Tab Review Result, Terdapat 4 Button Setelah Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID010",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID015",
+              stepDescription: "Notify Ke User Public",
+              pathAction:
+                "1. Ketika User Public Submit Form di Website\n2. Ketika Dokumen yang diajukan di approve ataupun di rejected ( TC-ID09 dan TC-ID010 ) user public menerima notif email",
+            },
+            {
+              tcId: "TC-ID016",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "hki",
+          category: "layanan",
+          badge: "Sheet 14",
+          title: "14. HKI - Hak Kekayaan Intelektual",
+          subtitle:
+            "Modul: HR Legal - Website • Fitur: Hak Kekayaan Intelektual",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Hak Kekayaan Intelektual",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat Baru Data dan Detail HKI",
+              pathAction:
+                "1. Klik Button New\n2. Isi Form Hak Kekayaan Intelektual\n3. Isi Name HKI\n4. Isi Jenis\n5. Klik Tambahkan Satu Baris untuk menambahkan detail\n6. Muncul Wizard Form Inputan\n- Nomor Registrasi\n- Obyek HKI\n- Pemilik\n- Institusi Penerbit\n- Kelas Barang/Jasa\n- Keterangan\n- Tanggal Terbit\n- Tanggal Efektif\n- Tanggal Berakhir\n- Sisa Hari\n- Dokumen\n7. Klik Simpan",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Klik Simpan",
+              pathAction: "1. Data Berhasil Tersimpan",
+            },
+          ],
+        },
+        {
+          id: "investigasi_internal",
+          category: "layanan",
+          badge: "Sheet 15",
+          title: "15. Investigasi Internal",
+          subtitle: "Modul: HR Legal - Website • Fitur: Investigasi Internal",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Investigasi Internal",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat Baru Investigasi Internal",
+              pathAction:
+                "1. Klik Button New\n2. Isi Form Investigasi Internal\n3. Isi Tab Informasi Kasus\n4. Isi Tab Pelapor dan Terlapor\n5. Isi Tab Investigasi\n6. Isi Tab Catatan",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Klik Simpan",
+              pathAction:
+                "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan Investigasi Internal - 01/000001/FIP/HRBP/10/2026",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Review Dokumen Investigasi Internal",
+              pathAction:
+                "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Dokumen Investigasi Internal Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Dokumen Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Report Bulanan",
+              pathAction:
+                "1. User Legal Kembali Ke TC-ID001 Di Dalam Listview bisa menggunakan fitur group by pertahun-bulan-hari",
+            },
+          ],
+        },
+        {
+          id: "dokumen_arsip",
+          category: "layanan",
+          badge: "Sheet 16",
+          title: "16. Dokumen Arsip",
+          subtitle: "Modul: HR Legal - Website • Fitur: Dokumen Arsip",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Dokumen Arsip",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat Baru Investigasi Internal",
+              pathAction:
+                "1. Klik Button New\n2. Isi Form Dokumen Arsip\n3. Isi Tab Bagian Informasi Dokumen\n4. isi Tab Masa Berlaku\n5. Penyimpanan",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Klik Simpan",
+              pathAction:
+                "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Review Dokumen Arsip",
+              pathAction:
+                "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Dokumen Arsip Approve",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Dokumen Arsip Rejected",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Notifikasi Ketika Dokumen Akan Expired",
+              pathAction:
+                "Akan Kirim notification di Odoo setelah statusnya Aman (selain dicabut atau direvisi/diganti) : \nWarning : 90 hari\nUrgent : 30 Hari\nSangat urgent <=15 hari (setiap hari)",
+            },
+          ],
+        },
+        {
+          id: "monitoring_kepatuhan",
+          category: "layanan",
+          badge: "Sheet 17",
+          title: "17. Monitoring Kepatuhan",
+          subtitle: "Modul: HR Legal - Website • Fitur: Dokumen Arsip",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Monitoring Kepatuhan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat Baru Monitoring Kepatuhan",
+              pathAction:
+                "1. Klik Button New\n2. Isi Detail Form Monitoring Kepatuhan\n3. Isi Tab Basic Information\n4. isi Tab Compliance Issue\n5. Isi Tab Risk\n6. Isi Tab Migitation",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Klik Simpan",
+              pathAction:
+                "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Review Dokumen Arsip",
+              pathAction:
+                "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Approve Dokumen Monitoring Kepatuhan",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Rejected Dokumen Monitoring Kepatuhan",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+            {
+              tcId: "TC-ID007",
+              stepDescription: "Menu Dashboard Persentase",
+              pathAction:
+                "1. Pilih Menu Lainnya\n2. Klik Submenu Persentase Kepatuhan",
+            },
+          ],
+        },
+        {
+          id: "peraturan_perusahaan",
+          category: "layanan",
+          badge: "Sheet 18",
+          title: "18. Perarturan Perusahaan",
+          subtitle: "Modul: HR Legal - Website • Fitur: Dokumen Arsip",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu Manajemen Peraturan Perusahaan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat / Menambahakan Peraturan Perusahaan",
+              pathAction:
+                "1. Klik Button New\n2. Isi Detail Form Monitoring Peraturan Perusahaan\n3. Isi Field Organisasi\n4. isi Tanggal Kadaluarsa\n5. Isi Status Peraturan\n6. Tambah Policy Line Klik Tambahakan satu baris\n7. Isi Detail Pada Popup Policy Line\n- Bab\n- Pasal\n- Status\n- Isi Pasal\n- Dasar Hukum\n- Catatan",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Klik Simpan",
+              pathAction:
+                "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan Company Policy - 01/000001/KP/HRBP/08/2026",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Review Peraturan Perusahaan",
+              pathAction:
+                "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Approve Dokumen Peraturan Perusahaan",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Rejected Dokumen Peraturan Perusahaan",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+          ],
+        },
+        {
+          id: "terminasi",
+          category: "layanan",
+          badge: "Sheet 19",
+          title: "19. Terminasi",
+          subtitle: "Modul: HR Legal - Website • Fitur: Dokumen Arsip",
+          defaultOpen: false,
+          rows: [
+            {
+              tcId: "TC-ID001",
+              stepDescription: "Buka Modul HR Legal - Website",
+              pathAction:
+                "1. Akses URL https://hr.mybintang.co.id/\n2. Login Menggunakan Akun Odoo\n3. Pilih Menu Lainnya\n4. Klik Submenu PHK/Terminasi Karyawan",
+            },
+            {
+              tcId: "TC-ID002",
+              stepDescription: "Membuat / Menambahakan PHK/Terminasi Karyawan",
+              pathAction:
+                "1. Klik Button New\n2. Isi Detail Form Monitoring Peraturan Perusahaan\n3. Isi Tab Employee Information\n- NIK Karyawan\n- Nama Lengkap\n- Jabatan\n- Organisasi\n- Departemen\n- Area\n- Status Kepegawaian\n- STSP\n- Bulan\n- Tahun\n- Kategori\n4. Isi Terminasi Details\n- Tanggal Pelanggaran\n- Tanggal Efektif PHK\n- Tanggal Terbit Surat\n- Keterangan\n- Email\n- No HP",
+            },
+            {
+              tcId: "TC-ID003",
+              stepDescription: "Klik Simpan",
+              pathAction:
+                "1. Data Berhasil Tersimpan\n2. Nama Dokumen akan otomatis terisi setelah data di simpan Employee Termination - 01/000001/PHK/HRBP/10/2026",
+            },
+            {
+              tcId: "TC-ID004",
+              stepDescription: "Review Dokumen Arsip",
+              pathAction:
+                "1. Klik Button Review\n2. Status Otomatis update menjadi Under Review",
+            },
+            {
+              tcId: "TC-ID005",
+              stepDescription: "Approve Dokumen PHK/Terminasi Karyawan",
+              pathAction:
+                "1. Klik Button Approve\n2. Klik Button On Progress\n3. Setelah Data Valid, Terdapat 4 Button Setelah Klik Button On Progress\na. Need Revision\nb. Completed\nc. Closed\nd. Cancelled",
+            },
+            {
+              tcId: "TC-ID006",
+              stepDescription: "Rejected Dokumen PHK/Terminasi Karyawan",
+              pathAction:
+                "1. Klik Button Reject\n2. Maka Status menjadi Rejected",
+            },
+          ],
+        },
+      ];
 
-    const container = document.getElementById('accordionContainer');
-    const searchInput = document.getElementById('searchInput');
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    let currentFilter = 'all';
+      const container = document.getElementById("accordionContainer");
+      const searchInput = document.getElementById("searchInput");
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      let currentFilter = "all";
 
-    const SECTION_MAP = new Map();
-    MANUAL_SECTIONS.forEach(item => {
-      const stepsText = (item.steps || []).map(s => s.stepTitle + ' ' + s.actions.join(' ')).join(' ');
-      const rowsText = (item.rows || []).map(r => r.tcId + ' ' + r.stepDescription + ' ' + r.pathAction).join(' ');
-      item._searchText = (item.title + ' ' + item.subtitle + ' ' + item.badge + ' ' + stepsText + ' ' + rowsText).toLowerCase();
-      SECTION_MAP.set(item.id, item);
-    });
+      const SECTION_MAP = new Map();
+      MANUAL_SECTIONS.forEach((item) => {
+        const stepsText = (item.steps || [])
+          .map((s) => s.stepTitle + " " + s.actions.join(" "))
+          .join(" ");
+        const rowsText = (item.rows || [])
+          .map((r) => r.tcId + " " + r.stepDescription + " " + r.pathAction)
+          .join(" ");
+        item._searchText = (
+          item.title +
+          " " +
+          item.subtitle +
+          " " +
+          item.badge +
+          " " +
+          stepsText +
+          " " +
+          rowsText
+        ).toLowerCase();
+        SECTION_MAP.set(item.id, item);
+      });
 
-    function escapeHtml(str) {
-      return String(str || '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
 
-    function renderAccordionBody(item) {
-      const imageMap = window.MANUAL_IMAGES || {};
-      const imgData = imageMap[item.id] || { url: "", caption: "Gambar belum dikonfigurasi di images-config.js" };
-      const hasValidImage = imgData.url && imgData.url.trim() !== "";
+      function renderAccordionBody(item) {
+        const imageMap = window.MANUAL_IMAGES || {};
+        const imgData = imageMap[item.id] || {
+          url: "",
+          caption: "Gambar belum dikonfigurasi di images-config.js",
+        };
+        const hasValidImage = imgData.url && imgData.url.trim() !== "";
 
-      const stepsHtml = item.rows ? `
+        const stepsHtml = item.rows
+          ? `
         <div class="overflow-x-auto rounded-lg border border-slate-200">
           <table class="min-w-full divide-y divide-slate-200 text-sm">
             <thead class="bg-slate-50 text-slate-600 font-semibold text-xs uppercase">
@@ -1645,88 +1995,103 @@
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-200 bg-white text-slate-700 align-top">
-              ${item.rows.map(row => `
+              ${item.rows
+                .map(
+                  (row) => `
                 <tr class="hover:bg-slate-50/70">
                   <td class="px-4 py-3 font-mono text-xs font-semibold text-indigo-700 whitespace-nowrap">${escapeHtml(row.tcId)}</td>
                   <td class="px-4 py-3 font-medium text-slate-900">${escapeHtml(row.stepDescription)}</td>
                   <td class="px-4 py-3 whitespace-pre-line leading-relaxed text-slate-700">${escapeHtml(row.pathAction)}</td>
                 </tr>
-              `).join('')}
+              `,
+                )
+                .join("")}
             </tbody>
           </table>
         </div>
-      ` : (item.steps || []).map(step => `
+      `
+          : (item.steps || [])
+              .map(
+                (step) => `
         <div class="border-l-2 border-indigo-200 pl-4 py-1">
           <h4 class="font-semibold text-slate-900 text-sm mb-2">${step.stepTitle}</h4>
           <ol class="list-decimal list-outside ml-4 space-y-1.5 text-sm text-slate-700 leading-relaxed">
-            ${step.actions.map(act => `<li>${act}</li>`).join('')}
+            ${step.actions.map((act) => `<li>${act}</li>`).join("")}
           </ol>
         </div>
-      `).join('');
+      `,
+              )
+              .join("");
 
-      const imageBlockHtml = `
+        const imageBlockHtml = `
         <div class="mt-6 pt-5 border-t border-slate-100">
           <div class="flex items-center justify-between mb-2">
             <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Preview / Screenshot Menu (Key: <code class="text-indigo-600 bg-indigo-50 px-1.5 py-0.5 rounded">${item.id}</code>)</span>
           </div>
-          ${hasValidImage ? `
+          ${
+            hasValidImage
+              ? `
             <figure class="rounded-lg border border-slate-200 overflow-hidden bg-slate-50">
               <img src="${imgData.url}" alt="${escapeHtml(item.title)}" class="w-full max-h-[520px] object-contain mx-auto bg-white" loading="lazy" />
-              ${imgData.caption ? `<figcaption class="px-4 py-2.5 text-xs text-slate-600 bg-slate-50 border-t border-slate-200 text-center">${escapeHtml(imgData.caption)}</figcaption>` : ''}
+              ${imgData.caption ? `<figcaption class="px-4 py-2.5 text-xs text-slate-600 bg-slate-50 border-t border-slate-200 text-center">${escapeHtml(imgData.caption)}</figcaption>` : ""}
             </figure>
-          ` : `
+          `
+              : `
             <div class="rounded-lg border-2 border-dashed border-slate-300 bg-slate-50 p-6 text-center">
               <p class="text-xs font-medium text-slate-600">URL gambar untuk menu <strong>${escapeHtml(item.title)}</strong> belum diisi.</p>
               <p class="text-xs text-slate-400 mt-1">Silakan isi properti <code class="text-indigo-600">${item.id}.url</code> pada file <code>images-config.js</code>.</p>
             </div>
-          `}
+          `
+          }
         </div>
       `;
 
-      return `
+        return `
         <div class="px-5 pb-6 pt-3 border-t border-slate-100 space-y-4">
           ${stepsHtml}
           ${imageBlockHtml}
         </div>
       `;
-    }
+      }
 
-    function ensureBodyRendered(accordionEl) {
-      const contentEl = accordionEl.querySelector('.accordion-content');
-      if (contentEl && !contentEl.dataset.rendered) {
-        const item = SECTION_MAP.get(accordionEl.dataset.id);
-        if (item) {
-          contentEl.innerHTML = renderAccordionBody(item);
-          contentEl.dataset.rendered = '1';
+      function ensureBodyRendered(accordionEl) {
+        const contentEl = accordionEl.querySelector(".accordion-content");
+        if (contentEl && !contentEl.dataset.rendered) {
+          const item = SECTION_MAP.get(accordionEl.dataset.id);
+          if (item) {
+            contentEl.innerHTML = renderAccordionBody(item);
+            contentEl.dataset.rendered = "1";
+          }
         }
       }
-    }
 
-    function renderAccordions() {
-      const keyword = searchInput.value.toLowerCase().trim();
+      function renderAccordions() {
+        const keyword = searchInput.value.toLowerCase().trim();
 
-      const filtered = MANUAL_SECTIONS.filter(item => {
-        const matchCategory = currentFilter === 'all' || item.category === currentFilter;
-        const matchKeyword = !keyword || item._searchText.includes(keyword);
-        return matchCategory && matchKeyword;
-      });
+        const filtered = MANUAL_SECTIONS.filter((item) => {
+          const matchCategory =
+            currentFilter === "all" || item.category === currentFilter;
+          const matchKeyword = !keyword || item._searchText.includes(keyword);
+          return matchCategory && matchKeyword;
+        });
 
-      if (filtered.length === 0) {
-        container.innerHTML = `
+        if (filtered.length === 0) {
+          container.innerHTML = `
           <div class="bg-white rounded-xl border border-slate-200 p-8 text-center text-slate-500 text-sm">
             Tidak ditemukan menu atau panduan yang sesuai dengan pencarian "<strong>${escapeHtml(searchInput.value)}</strong>".
           </div>
         `;
-        return;
-      }
+          return;
+        }
 
-      container.innerHTML = filtered.map(item => {
-        const isOpen = !!item.defaultOpen;
-        return `
-          <div class="accordion-item bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden ${isOpen ? 'active' : ''}" data-id="${item.id}">
+        container.innerHTML = filtered
+          .map((item) => {
+            const isOpen = !!item.defaultOpen;
+            return `
+          <div class="accordion-item bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden ${isOpen ? "active" : ""}" data-id="${item.id}">
             <button type="button" class="accordion-header w-full px-5 py-4 flex items-center justify-between gap-4 text-left hover:bg-slate-50/80 transition focus:outline-none">
               <div class="flex items-start sm:items-center gap-3 sm:gap-4 flex-col sm:flex-row flex-1 min-w-0">
-                <span class="inline-flex items-center justify-center sm:w-44 px-3 py-1 rounded-md text-xs font-semibold text-center ${item.category === 'umum' ? 'bg-amber-50 text-amber-700 border border-amber-200' : 'bg-indigo-50 text-indigo-700 border border-indigo-200'} shrink-0">
+                <span class="inline-flex items-center justify-center sm:w-44 px-3 py-1 rounded-md text-xs font-semibold text-center ${item.category === "umum" ? "bg-amber-50 text-amber-700 border border-amber-200" : "bg-indigo-50 text-indigo-700 border border-indigo-200"} shrink-0">
                   ${item.badge}
                 </span>
                 <div class="min-w-0">
@@ -1740,56 +2105,71 @@
                 </svg>
               </span>
             </button>
-            <div class="accordion-content" ${isOpen ? 'data-rendered="1"' : ''}>
-              ${isOpen ? renderAccordionBody(item) : ''}
+            <div class="accordion-content" ${isOpen ? 'data-rendered="1"' : ""}>
+              ${isOpen ? renderAccordionBody(item) : ""}
             </div>
           </div>
         `;
-      }).join('');
-    }
-
-    container.addEventListener('click', (e) => {
-      const header = e.target.closest('.accordion-header');
-      if (!header) return;
-      const itemEl = header.closest('.accordion-item');
-      if (!itemEl) return;
-      if (!itemEl.classList.contains('active')) {
-        ensureBodyRendered(itemEl);
+          })
+          .join("");
       }
-      itemEl.classList.toggle('active');
-    });
 
-    let searchTimer;
-    searchInput.addEventListener('input', () => {
-      clearTimeout(searchTimer);
-      searchTimer = setTimeout(renderAccordions, 150);
-    });
+      container.addEventListener("click", (e) => {
+        const header = e.target.closest(".accordion-header");
+        if (!header) return;
+        const itemEl = header.closest(".accordion-item");
+        if (!itemEl) return;
+        if (!itemEl.classList.contains("active")) {
+          ensureBodyRendered(itemEl);
+        }
+        itemEl.classList.toggle("active");
+      });
 
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterButtons.forEach(b => {
-          b.classList.remove('active', 'bg-indigo-600', 'text-white');
-          b.classList.add('bg-white', 'border', 'border-slate-300', 'text-slate-700');
+      let searchTimer;
+      searchInput.addEventListener("input", () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(renderAccordions, 150);
+      });
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterButtons.forEach((b) => {
+            b.classList.remove("active", "bg-indigo-600", "text-white");
+            b.classList.add(
+              "bg-white",
+              "border",
+              "border-slate-300",
+              "text-slate-700",
+            );
+          });
+          btn.classList.add("active", "bg-indigo-600", "text-white");
+          btn.classList.remove(
+            "bg-white",
+            "border",
+            "border-slate-300",
+            "text-slate-700",
+          );
+          currentFilter = btn.dataset.filter;
+          renderAccordions();
         });
-        btn.classList.add('active', 'bg-indigo-600', 'text-white');
-        btn.classList.remove('bg-white', 'border', 'border-slate-300', 'text-slate-700');
-        currentFilter = btn.dataset.filter;
-        renderAccordions();
       });
-    });
 
-    document.getElementById('expandAllBtn').addEventListener('click', () => {
-      document.querySelectorAll('.accordion-item').forEach(el => {
-        ensureBodyRendered(el);
-        el.classList.add('active');
+      document.getElementById("expandAllBtn").addEventListener("click", () => {
+        document.querySelectorAll(".accordion-item").forEach((el) => {
+          ensureBodyRendered(el);
+          el.classList.add("active");
+        });
       });
-    });
 
-    document.getElementById('collapseAllBtn').addEventListener('click', () => {
-      document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('active'));
-    });
+      document
+        .getElementById("collapseAllBtn")
+        .addEventListener("click", () => {
+          document
+            .querySelectorAll(".accordion-item")
+            .forEach((el) => el.classList.remove("active"));
+        });
 
-    renderAccordions();
-  </script>
-</body>
+      renderAccordions();
+    </script>
+  </body>
 </html>
